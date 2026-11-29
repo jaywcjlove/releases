@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Sun, 29 Nov 2026 14:28:19 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 23:16:24 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,14 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/react-md-editor released v4.2.6 #735]]></title>
+            <link>https://github.com/uiwjs/react-md-editor/commit/f1f8d7e24cb5dde15fec8083a4b11fe65914b211</link>
+            <guid>MDY6Q29tbWl0MjAzMDgyMTQ1OmYxZjhkN2UyNGNiNWRkZTE1ZmVjODA4M2E0YjExZmU2NTkxNGIyMTE=</guid>
+            <pubDate>Sun, 29 Nov 2026 15:32:38 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-md-editor/commit/f1f8d7e24cb5dde15fec8083a4b11fe65914b211">released v4.2.6 #735</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.11.29]]></title>
             <link>https://github.com/jaywcjlove/github-rank/commit/c86ce72a30b53792bb994930cbb922b64c65bcf3</link>
@@ -1991,14 +1999,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTAwNjcwMDIyNzo2YWUyYmEyNjhmYTQxMDRjMjlmNjgwZWI0MzBmMjUwM2FjMDAwNThm</guid>
             <pubDate>Mon, 01 Jun 2026 00:45:51 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/vidwall/commit/6ae2ba268fa4104c29f680eb430f2503ac00058f">released v1.14.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/app-i18n released v1.6.0]]></title>
-            <link>https://github.com/jaywcjlove/app-i18n/commit/82323c9b07ad9e13ce52ed4dbdcd9059155fd6a9</link>
-            <guid>MDY6Q29tbWl0MTE2NTQ3MTQyNTo4MjMyM2M5YjA3YWQ5ZTEzY2U1MmVkNGRiZGNkOTA1OTE1NWZkNmE5</guid>
-            <pubDate>Sat, 30 May 2026 04:23:38 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/app-i18n/commit/82323c9b07ad9e13ce52ed4dbdcd9059155fd6a9">released v1.6.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
