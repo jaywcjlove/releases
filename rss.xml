@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Sat, 28 Nov 2026 22:54:27 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 14:28:19 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,14 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.11.29]]></title>
+            <link>https://github.com/jaywcjlove/github-rank/commit/c86ce72a30b53792bb994930cbb922b64c65bcf3</link>
+            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OmM4NmNlNzJhMzBiNTM3OTJiYjk5NDkzMGNiYjkyMmI2NGM2NWJjZjM=</guid>
+            <pubDate>Sun, 29 Nov 2026 06:21:25 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/c86ce72a30b53792bb994930cbb922b64c65bcf3">chore(release): bump version to 26.11.29</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[uiwjs/react-md-editor released v4.2.5 #734
 
@@ -1959,22 +1967,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTIzMDg1MTYyNzo4YTQwNjZlYzcxNTA4ZWNiYTQ0Njg4NzNhNzRjZDQzNmI0NjBkNzVk</guid>
             <pubDate>Tue, 09 Jun 2026 03:21:28 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/zipora/commit/8a4066ec71508ecba4468873a74cd436b460d75d">released v1.6.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.6.8]]></title>
-            <link>https://github.com/jaywcjlove/github-rank/commit/0ab7e8c472ea8f5a76e175df46efa65cbce72c23</link>
-            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OjBhYjdlOGM0NzJlYThmNWE3NmUxNzVkZjQ2ZWZhNjVjYmNlNzJjMjM=</guid>
-            <pubDate>Mon, 08 Jun 2026 01:05:40 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/0ab7e8c472ea8f5a76e175df46efa65cbce72c23">chore(release): bump version to 26.6.8</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/zipora released v1.5.0]]></title>
-            <link>https://github.com/jaywcjlove/zipora/commit/f8fe3bd28a0c24a8a7d88061a1730e745219b164</link>
-            <guid>MDY6Q29tbWl0MTIzMDg1MTYyNzpmOGZlM2JkMjhhMGMyNGE4YTdkODgwNjFhMTczMGU3NDUyMTliMTY0</guid>
-            <pubDate>Mon, 08 Jun 2026 01:04:06 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/zipora/commit/f8fe3bd28a0c24a8a7d88061a1730e745219b164">released v1.5.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>

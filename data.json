@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0MTgxMjAwMzY0OmM4NmNlNzJhMzBiNTM3OTJiYjk5NDkzMGNiYjkyMmI2NGM2NWJjZjM=",
+    "type": "commits",
+    "title": "chore(release): bump version to 26.11.29",
+    "repo": "jaywcjlove/github-rank",
+    "sha": "c86ce72a30b53792bb994930cbb922b64c65bcf3",
+    "url": "https://github.com/jaywcjlove/github-rank/commit/c86ce72a30b53792bb994930cbb922b64c65bcf3",
+    "created_at": "2026-11-29T06:21:25.000Z",
+    "state": "committer",
+    "version": "26.11.29"
+  },
+  {
     "id": "MDY6Q29tbWl0MjAzMDgyMTQ1Ojc2ZDZjOTRmMjg3MTc2NTg2YWNiYjMzMWI0ZjI3OTViMTI3ZWQwZDc=",
     "type": "commits",
     "title": "released v4.2.5 #734\n\nhttps://github.com/uiwjs/react-md-editor/pull/734",
@@ -2629,28 +2640,6 @@
     "version": "1.6.0"
   },
   {
-    "id": "MDY6Q29tbWl0MTgxMjAwMzY0OjBhYjdlOGM0NzJlYThmNWE3NmUxNzVkZjQ2ZWZhNjVjYmNlNzJjMjM=",
-    "type": "commits",
-    "title": "chore(release): bump version to 26.6.8",
-    "repo": "jaywcjlove/github-rank",
-    "sha": "0ab7e8c472ea8f5a76e175df46efa65cbce72c23",
-    "url": "https://github.com/jaywcjlove/github-rank/commit/0ab7e8c472ea8f5a76e175df46efa65cbce72c23",
-    "created_at": "2026-06-08T01:05:40.000Z",
-    "state": "committer",
-    "version": "26.6.8"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTIzMDg1MTYyNzpmOGZlM2JkMjhhMGMyNGE4YTdkODgwNjFhMTczMGU3NDUyMTliMTY0",
-    "type": "commits",
-    "title": "released v1.5.0",
-    "repo": "jaywcjlove/zipora",
-    "sha": "f8fe3bd28a0c24a8a7d88061a1730e745219b164",
-    "url": "https://github.com/jaywcjlove/zipora/commit/f8fe3bd28a0c24a8a7d88061a1730e745219b164",
-    "created_at": "2026-06-08T09:04:06.000+08:00",
-    "state": "committer",
-    "version": "1.5.0"
-  },
-  {
     "id": "MDY6Q29tbWl0MTAwNjcwMDIyNzoyNWJmYzY1ODc3YTdiMWFjMjU4MWNlZjg1YTg4NThjMDdlZDM4ZDI1",
     "type": "commits",
     "title": "released v1.15.0",
@@ -2868,7 +2857,7 @@
     "created_at": "2025-06-24T13:25:02Z",
     "state": "merged",
     "number": 6,
-    "stars": "530"
+    "stars": "531"
   },
   {
     "id": 2526870275,
