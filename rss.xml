@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Tue, 01 Dec 2026 07:50:22 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 14:32:42 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,22 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.12.1]]></title>
+            <link>https://github.com/jaywcjlove/github-rank/commit/5d086472cc4371e18afe937a361fc76ed51ffd68</link>
+            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OjVkMDg2NDcyY2M0MzcxZTE4YWZlOTM3YTM2MWZjNzZlZDUxZmZkNjg=</guid>
+            <pubDate>Tue, 01 Dec 2026 15:07:30 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/5d086472cc4371e18afe937a361fc76ed51ffd68">chore(release): bump version to 26.12.1</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/rightmenu-master released v4.13.1]]></title>
+            <link>https://github.com/jaywcjlove/rightmenu-master/commit/24aeb44d4f4833a0cd106d018bbf016adf8ec9e2</link>
+            <guid>MDY6Q29tbWl0ODc3MTUwMDI1OjI0YWViNDRkNGY0ODMzYTBjZDEwNmQwMThiYmYwMTZhZGY4ZWM5ZTI=</guid>
+            <pubDate>Tue, 01 Dec 2026 10:16:04 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/rightmenu-master/commit/24aeb44d4f4833a0cd106d018bbf016adf8ec9e2">released v4.13.1</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[uiwjs/react-codemirror released v4.25.14]]></title>
             <link>https://github.com/uiwjs/react-codemirror/commit/571ab4c47d8d606116f149708caa2a01bd57992a</link>
@@ -1983,14 +1999,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTIzMDg1MTYyNzo4YTQwNjZlYzcxNTA4ZWNiYTQ0Njg4NzNhNzRjZDQzNmI0NjBkNzVk</guid>
             <pubDate>Tue, 09 Jun 2026 03:21:28 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/zipora/commit/8a4066ec71508ecba4468873a74cd436b460d75d">released v1.6.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/vidwall released v1.15.0]]></title>
-            <link>https://github.com/jaywcjlove/vidwall/commit/25bfc65877a7b1ac2581cef85a8858c07ed38d25</link>
-            <guid>MDY6Q29tbWl0MTAwNjcwMDIyNzoyNWJmYzY1ODc3YTdiMWFjMjU4MWNlZjg1YTg4NThjMDdlZDM4ZDI1</guid>
-            <pubDate>Wed, 03 Jun 2026 05:56:08 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/vidwall/commit/25bfc65877a7b1ac2581cef85a8858c07ed38d25">released v1.15.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
