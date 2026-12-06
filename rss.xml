@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Sat, 05 Dec 2026 23:23:55 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 14:37:07 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,28 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[jaywcjlove/awesome-mac Add Qwen to the Usagebar entries in AI Tools and Menu Bar Tools (#5506)
+
+Qwen support shipped in v1.14.0 and is in the current release. Sync the
+provider list in English, Chinese, Japanese, Korean, and Portuguese.]]></title>
+            <link>https://github.com/jaywcjlove/awesome-mac/commit/96ad387f2b374dca477b44c03aef7ae0624ff072</link>
+            <guid>MDY6Q29tbWl0NjM1MzkwNTU6OTZhZDM4N2YyYjM3NGRjYTQ3N2I0NGMwM2FlZjdhZTA2MjRmZjA3Mg==</guid>
+            <pubDate>Sun, 06 Dec 2026 02:57:12 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/awesome-mac/commit/96ad387f2b374dca477b44c03aef7ae0624ff072">Add Qwen to the Usagebar entries in AI Tools and Menu Bar Tools (#5506)
+
+Qwen support shipped in v1.14.0 and is in the current release. Sync the
+provider list in English, Chinese, Japanese, Korean, and Portuguese.</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/mousio released v3.3.1]]></title>
+            <link>https://github.com/jaywcjlove/mousio/commit/8b1996d2b7720b312524a603623c9227f5284ff3</link>
+            <guid>MDY6Q29tbWl0OTk1NDI4MjY0OjhiMTk5NmQyYjc3MjBiMzEyNTI0YTYwMzYyM2M5MjI3ZjUyODRmZjM=</guid>
+            <pubDate>Sun, 06 Dec 2026 00:47:02 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/mousio/commit/8b1996d2b7720b312524a603623c9227f5284ff3">released v3.3.1</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/jumpro released v1.0.0]]></title>
             <link>https://github.com/jaywcjlove/jumpro/commit/95ac8e92c96ddcfdd109dcb80542b52a86ad53a5</link>
@@ -1895,14 +1917,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTE1MzgxNjkyNzpkZmVkMjVkNjMwZWE3MTU4Njk0ZGY1Y2ViNWRiMGE5YzY1OWYzOGE0</guid>
             <pubDate>Wed, 17 Jun 2026 07:36:38 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/scap/commit/dfed25d630ea7158694df5ceb5db0a9c659f38a4">released v1.3.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.6.15]]></title>
-            <link>https://github.com/jaywcjlove/github-rank/commit/0776c62d98782fa40a679f4e1f81036c45dd5736</link>
-            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OjA3NzZjNjJkOTg3ODJmYTQwYTY3OWY0ZTFmODEwMzZjNDVkZDU3MzY=</guid>
-            <pubDate>Mon, 15 Jun 2026 01:30:00 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/0776c62d98782fa40a679f4e1f81036c45dd5736">chore(release): bump version to 26.6.15</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
