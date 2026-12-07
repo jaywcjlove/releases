@@ -1,5 +1,38 @@
 [
   {
+    "id": "MDY6Q29tbWl0Mjg3NzI0MDEzOjJjZjRmYjM5YTRkY2E0YmJmNWRlMThlZWFhYjFjZDQ0OTZiYjdlZTQ=",
+    "type": "commits",
+    "title": "released v2.1.4 #16",
+    "repo": "jaywcjlove/image2uri",
+    "sha": "2cf4fb39a4dca4bbf5de18eeaab1cd4496bb7ee4",
+    "url": "https://github.com/jaywcjlove/image2uri/commit/2cf4fb39a4dca4bbf5de18eeaab1cd4496bb7ee4",
+    "created_at": "2026-12-08T00:35:10.000+08:00",
+    "state": "committer",
+    "version": "2.1.4"
+  },
+  {
+    "id": "MDY6Q29tbWl0MzgyMzI3NjY4OmRmYmY3YWI3MWM2M2M1MGM1Njk5NTNmNmFjMjcwNmQxYWYxNTdjNmI=",
+    "type": "commits",
+    "title": "released v2.10.5 (#165)",
+    "repo": "uiwjs/react-color",
+    "sha": "dfbf7ab71c63c50c569953f6ac2706d1af157c6b",
+    "url": "https://github.com/uiwjs/react-color/commit/dfbf7ab71c63c50c569953f6ac2706d1af157c6b",
+    "created_at": "2026-12-08T00:27:33.000+08:00",
+    "state": "committer",
+    "version": "2.10.5"
+  },
+  {
+    "id": "MDY6Q29tbWl0NDUyMTM2NDEyOjdjMDU1YjEzYjgyYTU5NDUzZTc0MTllZmZmYzBkZjg2MDE1YWUwYjk=",
+    "type": "commits",
+    "title": "released v2.2.0",
+    "repo": "jaywcjlove/github-action-contributors",
+    "sha": "7c055b13b82a59453e7419efffc0df86015ae0b9",
+    "url": "https://github.com/jaywcjlove/github-action-contributors/commit/7c055b13b82a59453e7419efffc0df86015ae0b9",
+    "created_at": "2026-12-07T19:17:16.000+08:00",
+    "state": "committer",
+    "version": "2.2.0"
+  },
+  {
     "id": "MDY6Q29tbWl0NjM1MzkwNTU6OTZhZDM4N2YyYjM3NGRjYTQ3N2I0NGMwM2FlZjdhZTA2MjRmZjA3Mg==",
     "type": "commits",
     "title": "Add Qwen to the Usagebar entries in AI Tools and Menu Bar Tools (#5506)\n\nQwen support shipped in v1.14.0 and is in the current release. Sync the\nprovider list in English, Chinese, Japanese, Korean, and Portuguese.",
@@ -2618,28 +2651,6 @@
     "version": "0.1.5"
   },
   {
-    "id": "MDY6Q29tbWl0MTI2NTQzOTkzOTphMDk3ZmIwOTk2MjZkYTBhZDE1NjE5YTliYjNmMjA5ODFjMGM2YTNj",
-    "type": "commits",
-    "title": "released v0.1.5 (spa)",
-    "repo": "jaywcjlove/spa",
-    "sha": "a097fb099626da0ad15619a9bb3f20981c0c6a3c",
-    "url": "https://github.com/jaywcjlove/spa/commit/a097fb099626da0ad15619a9bb3f20981c0c6a3c",
-    "created_at": "2026-06-11T05:13:02.000+08:00",
-    "state": "committer",
-    "version": "0.1.5"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTE2NzYwMzkxNDo2Mjc2MjY0N2IxZjQ0MzMwODNlNmNmYTBhYzYyM2RiMjk4MGY1OTFj",
-    "type": "commits",
-    "title": "released v0.1.4 (spa)",
-    "repo": "jaywcjlove/homebrew-tap",
-    "sha": "62762647b1f4433083e6cfa0ac623db2980f591c",
-    "url": "https://github.com/jaywcjlove/homebrew-tap/commit/62762647b1f4433083e6cfa0ac623db2980f591c",
-    "created_at": "2026-06-11T04:42:21.000+08:00",
-    "state": "committer",
-    "version": "0.1.4"
-  },
-  {
     "id": "MDY6Q29tbWl0MTI2NTQzOTkzOTo3NzczZTI1YjJlM2IxMTE0MThjOTlhYzE4ZTUwOWJlNTdhNDY2MjJj",
     "type": "commits",
     "title": "released v0.1.4",
@@ -2693,17 +2704,6 @@
     "created_at": "2026-06-11T03:40:44.000+08:00",
     "state": "committer",
     "version": "0.1.1"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTIzMDg1MTYyNzo4YTQwNjZlYzcxNTA4ZWNiYTQ0Njg4NzNhNzRjZDQzNmI0NjBkNzVk",
-    "type": "commits",
-    "title": "released v1.6.0",
-    "repo": "jaywcjlove/zipora",
-    "sha": "8a4066ec71508ecba4468873a74cd436b460d75d",
-    "url": "https://github.com/jaywcjlove/zipora/commit/8a4066ec71508ecba4468873a74cd436b460d75d",
-    "created_at": "2026-06-09T11:21:28.000+08:00",
-    "state": "committer",
-    "version": "1.6.0"
   },
   {
     "id": 4121004782,
@@ -2879,7 +2879,7 @@
     "created_at": "2025-06-24T13:25:02Z",
     "state": "merged",
     "number": 6,
-    "stars": "539"
+    "stars": "540"
   },
   {
     "id": 2526870275,
