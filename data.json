@@ -1,5 +1,27 @@
 [
   {
+    "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDozNmYyZmNiM2NiZWUxNWQ0OWEzYmQzZGRmMWY3YzVlNmI5ZDEwMjJi",
+    "type": "commits",
+    "title": "released v1.15.0",
+    "repo": "jaywcjlove/vidcrop",
+    "sha": "36f2fcb3cbee15d49a3bd3ddf1f7c5e6b9d1022b",
+    "url": "https://github.com/jaywcjlove/vidcrop/commit/36f2fcb3cbee15d49a3bd3ddf1f7c5e6b9d1022b",
+    "created_at": "2026-12-09T04:44:37.000+08:00",
+    "state": "committer",
+    "version": "1.15.0"
+  },
+  {
+    "id": "MDY6Q29tbWl0MTgxMjAwMzY0OjM5MDMxOGRlZTI5YzgxM2UzZmE0NzYxZTYxNmVjYTViZGRkZjA2Nzk=",
+    "type": "commits",
+    "title": "chore(release): bump version to 26.12.8",
+    "repo": "jaywcjlove/github-rank",
+    "sha": "390318dee29c813e3fa4761e616eca5bdddf0679",
+    "url": "https://github.com/jaywcjlove/github-rank/commit/390318dee29c813e3fa4761e616eca5bdddf0679",
+    "created_at": "2026-12-08T10:29:48.000Z",
+    "state": "committer",
+    "version": "26.12.8"
+  },
+  {
     "id": "MDY6Q29tbWl0Mjg3NzI0MDEzOjJjZjRmYjM5YTRkY2E0YmJmNWRlMThlZWFhYjFjZDQ0OTZiYjdlZTQ=",
     "type": "commits",
     "title": "released v2.1.4 #16",
@@ -2673,39 +2695,6 @@
     "version": "0.1.2"
   },
   {
-    "id": "MDY6Q29tbWl0MTI2NTQzOTkzOTo4NjIxODhmOWI2YTA0YWZhYmMyOTE1YTg4NjAyZmRhYWUxMjFmMWM1",
-    "type": "commits",
-    "title": "released v0.1.2",
-    "repo": "jaywcjlove/spa",
-    "sha": "862188f9b6a04afabc2915a88602fdaae121f1c5",
-    "url": "https://github.com/jaywcjlove/spa/commit/862188f9b6a04afabc2915a88602fdaae121f1c5",
-    "created_at": "2026-06-11T03:54:38.000+08:00",
-    "state": "committer",
-    "version": "0.1.2"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTE2NzYwMzkxNDowZjFlOWU3YTA4YTE1NWI5NjE2MzE1OGM2MDJkNDk5MmEyYmIyZTBh",
-    "type": "commits",
-    "title": "released v0.1.1 (spa)",
-    "repo": "jaywcjlove/homebrew-tap",
-    "sha": "0f1e9e7a08a155b96163158c602d4992a2bb2e0a",
-    "url": "https://github.com/jaywcjlove/homebrew-tap/commit/0f1e9e7a08a155b96163158c602d4992a2bb2e0a",
-    "created_at": "2026-06-11T03:48:07.000+08:00",
-    "state": "committer",
-    "version": "0.1.1"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTI2NTQzOTkzOTo0MzAzZWU2MTQxYjcwYTYxZWI2ZjJhMTgwMzhjNjE3M2M4OTU3MWNj",
-    "type": "commits",
-    "title": "released v0.1.1",
-    "repo": "jaywcjlove/spa",
-    "sha": "4303ee6141b70a61eb6f2a18038c6173c89571cc",
-    "url": "https://github.com/jaywcjlove/spa/commit/4303ee6141b70a61eb6f2a18038c6173c89571cc",
-    "created_at": "2026-06-11T03:40:44.000+08:00",
-    "state": "committer",
-    "version": "0.1.1"
-  },
-  {
     "id": 4121004782,
     "type": "Organization",
     "repo": "rorkai/App-Store-Connect-CLI",
@@ -2857,7 +2846,7 @@
     "created_at": "2025-08-22T05:56:49Z",
     "state": "merged",
     "number": 17804,
-    "stars": "52.5K"
+    "stars": "52.7K"
   },
   {
     "id": 3312304333,
