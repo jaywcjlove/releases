@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0MzgyMzI3NjY4OmFkZWFjYzM1NTJkNTNjOGRjYmM0NjlkZjc1OTkzM2NlNjU5ZGY3MDg=",
+    "type": "commits",
+    "title": "released v2.10.6 (#208).",
+    "repo": "uiwjs/react-color",
+    "sha": "adeacc3552d53c8dcbc469df759933ce659df708",
+    "url": "https://github.com/uiwjs/react-color/commit/adeacc3552d53c8dcbc469df759933ce659df708",
+    "created_at": "2026-12-09T11:09:07.000+08:00",
+    "state": "committer",
+    "version": "2.10.6"
+  },
+  {
     "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDozNmYyZmNiM2NiZWUxNWQ0OWEzYmQzZGRmMWY3YzVlNmI5ZDEwMjJi",
     "type": "commits",
     "title": "released v1.15.0",
@@ -2846,7 +2857,7 @@
     "created_at": "2025-08-22T05:56:49Z",
     "state": "merged",
     "number": 17804,
-    "stars": "52.7K"
+    "stars": "52.8K"
   },
   {
     "id": 3312304333,

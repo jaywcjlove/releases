@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Wed, 09 Dec 2026 02:51:03 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 19:15:18 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,14 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/react-color released v2.10.6 (#208).]]></title>
+            <link>https://github.com/uiwjs/react-color/commit/adeacc3552d53c8dcbc469df759933ce659df708</link>
+            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OmFkZWFjYzM1NTJkNTNjOGRjYmM0NjlkZjc1OTkzM2NlNjU5ZGY3MDg=</guid>
+            <pubDate>Wed, 09 Dec 2026 03:09:07 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/adeacc3552d53c8dcbc469df759933ce659df708">released v2.10.6 (#208).</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/vidcrop released v1.15.0]]></title>
             <link>https://github.com/jaywcjlove/vidcrop/commit/36f2fcb3cbee15d49a3bd3ddf1f7c5e6b9d1022b</link>
