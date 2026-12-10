@@ -1,5 +1,27 @@
 [
   {
+    "id": "MDY6Q29tbWl0MTQ3NDc0NjIxNTpiMzAwNDYxMTNlMDFjYmU3MmYzMjI2YWMyM2YxZWFmYWQyYjQzYTQy",
+    "type": "commits",
+    "title": "released v1.2.0",
+    "repo": "jaywcjlove/jumpro",
+    "sha": "b30046113e01cbe72f3226ac23f1eafad2b43a42",
+    "url": "https://github.com/jaywcjlove/jumpro/commit/b30046113e01cbe72f3226ac23f1eafad2b43a42",
+    "created_at": "2026-12-11T03:28:15.000+08:00",
+    "state": "committer",
+    "version": "1.2.0"
+  },
+  {
+    "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDo1MzdhZDdmNGViNGJhMmU4ZDU0MDZjYmJhOTMyMjU5NDc3NWY5MGI5",
+    "type": "commits",
+    "title": "released v1.16.0",
+    "repo": "jaywcjlove/vidcrop",
+    "sha": "537ad7f4eb4ba2e8d5406cbba9322594775f90b9",
+    "url": "https://github.com/jaywcjlove/vidcrop/commit/537ad7f4eb4ba2e8d5406cbba9322594775f90b9",
+    "created_at": "2026-12-10T21:14:36.000+08:00",
+    "state": "committer",
+    "version": "1.16.0"
+  },
+  {
     "id": "MDY6Q29tbWl0MzgyMzI3NjY4OmFkZWFjYzM1NTJkNTNjOGRjYmM0NjlkZjc1OTkzM2NlNjU5ZGY3MDg=",
     "type": "commits",
     "title": "released v2.10.6 (#208).",
@@ -2651,17 +2673,6 @@
     "version": "0.1.6"
   },
   {
-    "id": "MDY6Q29tbWl0MTI2NTQzOTkzOTpkMmUwODhiMzNhOGFiZjgxNzhiNDY4ODdjMTMxYjY2YzIzYjZiMGU2",
-    "type": "commits",
-    "title": "released v0.1.6",
-    "repo": "jaywcjlove/spa",
-    "sha": "d2e088b33a8abf8178b46887c131b66c23b6b0e6",
-    "url": "https://github.com/jaywcjlove/spa/commit/d2e088b33a8abf8178b46887c131b66c23b6b0e6",
-    "created_at": "2026-06-11T12:34:27.000+08:00",
-    "state": "committer",
-    "version": "0.1.6"
-  },
-  {
     "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDo5YmY1NTM2NWJmZGI4MDZhNWM5MGZmNDY1NGZiOGUyZjQwZDAzZWZh",
     "type": "commits",
     "title": "released v1.5.0",
@@ -2682,28 +2693,6 @@
     "created_at": "2026-06-11T05:15:36.000+08:00",
     "state": "committer",
     "version": "0.1.5"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTI2NTQzOTkzOTo3NzczZTI1YjJlM2IxMTE0MThjOTlhYzE4ZTUwOWJlNTdhNDY2MjJj",
-    "type": "commits",
-    "title": "released v0.1.4",
-    "repo": "jaywcjlove/spa",
-    "sha": "7773e25b2e3b111418c99ac18e509be57a46622c",
-    "url": "https://github.com/jaywcjlove/spa/commit/7773e25b2e3b111418c99ac18e509be57a46622c",
-    "created_at": "2026-06-11T04:34:00.000+08:00",
-    "state": "committer",
-    "version": "0.1.4"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTE2NzYwMzkxNDo1Y2FiNzRmODY2M2UyM2EzYWEwY2Q4ZDUwNmNjMDA4YjM1MmE2OWNl",
-    "type": "commits",
-    "title": "released v0.1.2",
-    "repo": "jaywcjlove/homebrew-tap",
-    "sha": "5cab74f8663e23a3aa0cd8d506cc008b352a69ce",
-    "url": "https://github.com/jaywcjlove/homebrew-tap/commit/5cab74f8663e23a3aa0cd8d506cc008b352a69ce",
-    "created_at": "2026-06-11T04:02:17.000+08:00",
-    "state": "committer",
-    "version": "0.1.2"
   },
   {
     "id": 4121004782,
