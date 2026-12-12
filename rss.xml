@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Fri, 11 Dec 2026 22:14:57 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 20:56:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -16,11 +16,19 @@
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[jaywcjlove/jumpro released v1.2.0]]></title>
-            <link>https://github.com/jaywcjlove/jumpro/commit/b30046113e01cbe72f3226ac23f1eafad2b43a42</link>
-            <guid>MDY6Q29tbWl0MTQ3NDc0NjIxNTpiMzAwNDYxMTNlMDFjYmU3MmYzMjI2YWMyM2YxZWFmYWQyYjQzYTQy</guid>
-            <pubDate>Thu, 10 Dec 2026 19:28:15 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/jumpro/commit/b30046113e01cbe72f3226ac23f1eafad2b43a42">released v1.2.0</a>]]></description>
+            <title><![CDATA[jaywcjlove/awesome-mac released v2.2.0]]></title>
+            <link>https://github.com/jaywcjlove/awesome-mac/commit/e41346fe5908ba8b0bdf7522faae90496d3ede20</link>
+            <guid>MDY6Q29tbWl0NjM1MzkwNTU6ZTQxMzQ2ZmU1OTA4YmE4YjBiZGY3NTIyZmFhZTkwNDk2ZDNlZGUyMA==</guid>
+            <pubDate>Sat, 12 Dec 2026 08:22:39 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/awesome-mac/commit/e41346fe5908ba8b0bdf7522faae90496d3ede20">released v2.2.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/jumpro released v1.3.0]]></title>
+            <link>https://github.com/jaywcjlove/jumpro/commit/b5998bb89387a5e6bea5d5f5eea0290acb056047</link>
+            <guid>MDY6Q29tbWl0MTQ3NDc0NjIxNTpiNTk5OGJiODkzODdhNWU2YmVhNWQ1ZjVlZWEwMjkwYWNiMDU2MDQ3</guid>
+            <pubDate>Sat, 12 Dec 2026 00:18:34 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/jumpro/commit/b5998bb89387a5e6bea5d5f5eea0290acb056047">released v1.3.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
