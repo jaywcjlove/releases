@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Sat, 12 Dec 2026 20:56:59 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 20:11:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,38 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/npm-unpkg fix: paint sidebar file icons from Preview/icons SVGs]]></title>
+            <link>https://github.com/uiwjs/npm-unpkg/pull/175</link>
+            <guid>6985528521</guid>
+            <pubDate>Sun, 13 Dec 2026 19:31:22 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/npm-unpkg/pull/175">fix: paint sidebar file icons from Preview/icons SVGs</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/npm-unpkg fix: show custom file icons in the sidebar tree]]></title>
+            <link>https://github.com/uiwjs/npm-unpkg/pull/174</link>
+            <guid>6984905384</guid>
+            <pubDate>Sun, 13 Dec 2026 18:40:52 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/npm-unpkg/pull/174">fix: show custom file icons in the sidebar tree</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/npm-unpkg fix: restore sidebar file tree after UNPKG meta API change]]></title>
+            <link>https://github.com/uiwjs/npm-unpkg/pull/173</link>
+            <guid>6984718892</guid>
+            <pubDate>Sun, 13 Dec 2026 18:26:22 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/npm-unpkg/pull/173">fix: restore sidebar file tree after UNPKG meta API change</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-md-editor released v4.2.7 (#736)]]></title>
+            <link>https://github.com/uiwjs/react-md-editor/commit/df1e82fc2b9454fdd1775c70cf677394ab36e64b</link>
+            <guid>MDY6Q29tbWl0MjAzMDgyMTQ1OmRmMWU4MmZjMmI5NDU0ZmRkMTc3NWM3MGNmNjc3Mzk0YWIzNmU2NGI=</guid>
+            <pubDate>Sun, 13 Dec 2026 18:01:45 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-md-editor/commit/df1e82fc2b9454fdd1775c70cf677394ab36e64b">released v4.2.7 (#736)</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/awesome-mac released v2.2.0]]></title>
             <link>https://github.com/jaywcjlove/awesome-mac/commit/e41346fe5908ba8b0bdf7522faae90496d3ede20</link>
@@ -1992,14 +2024,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[jaywcjlove/zipora released v1.7.0]]></title>
-            <link>https://github.com/jaywcjlove/zipora/commit/e7892af0250875727cd7f3ef4e7a21b95d8b12a1</link>
-            <guid>MDY6Q29tbWl0MTIzMDg1MTYyNzplNzg5MmFmMDI1MDg3NTcyN2NkN2YzZWY0ZTdhMjFiOTVkOGIxMmEx</guid>
-            <pubDate>Fri, 12 Jun 2026 01:46:53 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/zipora/commit/e7892af0250875727cd7f3ef4e7a21b95d8b12a1">released v1.7.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
             <title><![CDATA[jaywcjlove/homebrew-tap released v0.1.6 (spa)]]></title>
             <link>https://github.com/jaywcjlove/homebrew-tap/commit/7357aa3ece35dab57d01029b0b7a3f024b7806f7</link>
             <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDo3MzU3YWEzZWNlMzVkYWI1N2QwMTAyOWIwYjdhM2YwMjRiNzgwNmY3</guid>
@@ -2334,22 +2358,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <pubDate>Fri, 04 Jun 2021 15:00:13 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/brillout/awesome-react-components/pull/300">Add react-md-editor</a>]]></description>
             <enclosure url="https://github.com/brillout.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[rehypejs/rehype Add `rehype-attr` to list of plugins]]></title>
-            <link>https://github.com/rehypejs/rehype/pull/57</link>
-            <guid>892085347</guid>
-            <pubDate>Fri, 14 May 2021 16:54:45 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/rehypejs/rehype/pull/57">Add `rehype-attr` to list of plugins</a>]]></description>
-            <enclosure url="https://github.com/rehypejs.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[uiwjs/react-md-editor feat: Optimize the code and support shortcut keys.  #41 #116]]></title>
-            <link>https://github.com/uiwjs/react-md-editor/pull/117</link>
-            <guid>824160663</guid>
-            <pubDate>Mon, 08 Mar 2021 04:49:26 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/uiwjs/react-md-editor/pull/117">feat: Optimize the code and support shortcut keys.  #41 #116</a>]]></description>
-            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
         </item>
     </channel>
 </rss>
