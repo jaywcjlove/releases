@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Wed, 16 Dec 2026 16:13:32 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 23:29:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,14 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/react-color released v2.10.9]]></title>
+            <link>https://github.com/uiwjs/react-color/commit/daeffa3033c276b1ed8b630f15d13ec8ccdb7bdc</link>
+            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OmRhZWZmYTMwMzNjMjc2YjFlZDhiNjMwZjE1ZDEzZWM4Y2NkYjdiZGM=</guid>
+            <pubDate>Wed, 16 Dec 2026 18:00:13 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/daeffa3033c276b1ed8b630f15d13ec8ccdb7bdc">released v2.10.9</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/jumpro released v1.6.0]]></title>
             <link>https://github.com/jaywcjlove/jumpro/commit/8a267c96c9b620dd7d284d0c06c73ab49cf305f8</link>
@@ -2037,22 +2045,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTA1ODI0NTA3NDplMzBkNjE3MWNkNjRlNzVmYmI4NzY3MzNiY2FhMDA2ZDk0MzVlYzRi</guid>
             <pubDate>Tue, 30 Jun 2026 02:49:45 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/vidcrop/commit/e30d6171cd64e75fbb876733bcaa006d9435ec4b">released v1.5.3</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.6.29]]></title>
-            <link>https://github.com/jaywcjlove/github-rank/commit/d1d1a61601f71d7829160513b1967a27cb598715</link>
-            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OmQxZDFhNjE2MDFmNzFkNzgyOTE2MDUxM2IxOTY3YTI3Y2I1OTg3MTU=</guid>
-            <pubDate>Mon, 29 Jun 2026 01:25:40 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/d1d1a61601f71d7829160513b1967a27cb598715">chore(release): bump version to 26.6.29</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/vidcrop released v1.5.2]]></title>
-            <link>https://github.com/jaywcjlove/vidcrop/commit/f829ea3148d1161445a77075b46d16ea39c37ad1</link>
-            <guid>MDY6Q29tbWl0MTA1ODI0NTA3NDpmODI5ZWEzMTQ4ZDExNjE0NDVhNzcwNzViNDZkMTZlYTM5YzM3YWQx</guid>
-            <pubDate>Sat, 27 Jun 2026 17:21:10 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/vidcrop/commit/f829ea3148d1161445a77075b46d16ea39c37ad1">released v1.5.2</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>

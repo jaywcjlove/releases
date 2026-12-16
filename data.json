@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0MzgyMzI3NjY4OmRhZWZmYTMwMzNjMjc2YjFlZDhiNjMwZjE1ZDEzZWM4Y2NkYjdiZGM=",
+    "type": "commits",
+    "title": "released v2.10.9",
+    "repo": "uiwjs/react-color",
+    "sha": "daeffa3033c276b1ed8b630f15d13ec8ccdb7bdc",
+    "url": "https://github.com/uiwjs/react-color/commit/daeffa3033c276b1ed8b630f15d13ec8ccdb7bdc",
+    "created_at": "2026-12-17T02:00:13.000+08:00",
+    "state": "committer",
+    "version": "2.10.9"
+  },
+  {
     "id": "MDY6Q29tbWl0MTQ3NDc0NjIxNTo4YTI2N2M5NmM5YjYyMGRkN2QyODRkMGMwNmM3M2FiNDljZjMwNWY4",
     "type": "commits",
     "title": "released v1.6.0",
@@ -2726,28 +2737,6 @@
     "created_at": "2026-06-30T10:49:45.000+08:00",
     "state": "committer",
     "version": "1.5.3"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTgxMjAwMzY0OmQxZDFhNjE2MDFmNzFkNzgyOTE2MDUxM2IxOTY3YTI3Y2I1OTg3MTU=",
-    "type": "commits",
-    "title": "chore(release): bump version to 26.6.29",
-    "repo": "jaywcjlove/github-rank",
-    "sha": "d1d1a61601f71d7829160513b1967a27cb598715",
-    "url": "https://github.com/jaywcjlove/github-rank/commit/d1d1a61601f71d7829160513b1967a27cb598715",
-    "created_at": "2026-06-29T01:25:40.000Z",
-    "state": "committer",
-    "version": "26.6.29"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDpmODI5ZWEzMTQ4ZDExNjE0NDVhNzcwNzViNDZkMTZlYTM5YzM3YWQx",
-    "type": "commits",
-    "title": "released v1.5.2",
-    "repo": "jaywcjlove/vidcrop",
-    "sha": "f829ea3148d1161445a77075b46d16ea39c37ad1",
-    "url": "https://github.com/jaywcjlove/vidcrop/commit/f829ea3148d1161445a77075b46d16ea39c37ad1",
-    "created_at": "2026-06-28T01:21:10.000+08:00",
-    "state": "committer",
-    "version": "1.5.2"
   },
   {
     "id": 4121004782,
