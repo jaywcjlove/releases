@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Mon, 14 Dec 2026 23:07:56 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 01:27:11 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -16,11 +16,51 @@
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[jaywcjlove/jumpro released v1.4.0]]></title>
-            <link>https://github.com/jaywcjlove/jumpro/commit/86c08ea5e07176b806086eb41a8eddd362ee0cc1</link>
-            <guid>MDY6Q29tbWl0MTQ3NDc0NjIxNTo4NmMwOGVhNWUwNzE3NmI4MDYwODZlYjQxYThlZGRkMzYyZWUwY2Mx</guid>
-            <pubDate>Mon, 14 Dec 2026 21:23:49 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/jumpro/commit/86c08ea5e07176b806086eb41a8eddd362ee0cc1">released v1.4.0</a>]]></description>
+            <title><![CDATA[jaywcjlove/jumpro released v1.6.0]]></title>
+            <link>https://github.com/jaywcjlove/jumpro/commit/8a267c96c9b620dd7d284d0c06c73ab49cf305f8</link>
+            <guid>MDY6Q29tbWl0MTQ3NDc0NjIxNTo4YTI2N2M5NmM5YjYyMGRkN2QyODRkMGMwNmM3M2FiNDljZjMwNWY4</guid>
+            <pubDate>Tue, 15 Dec 2026 19:31:16 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/jumpro/commit/8a267c96c9b620dd7d284d0c06c73ab49cf305f8">released v1.6.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/daybar released v4.4.0]]></title>
+            <link>https://github.com/jaywcjlove/daybar/commit/b61cd038b8f26bf6f7fc35307ffab57632f5177f</link>
+            <guid>MDY6Q29tbWl0OTExNzQxNzc0OmI2MWNkMDM4YjhmMjZiZjZmN2ZjMzUzMDdmZmFiNTc2MzJmNTE3N2Y=</guid>
+            <pubDate>Tue, 15 Dec 2026 19:23:26 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/daybar/commit/b61cd038b8f26bf6f7fc35307ffab57632f5177f">released v4.4.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.12.15]]></title>
+            <link>https://github.com/jaywcjlove/github-rank/commit/875251bed2f5fbe564e3026c0ff6eaaf15708923</link>
+            <guid>MDY6Q29tbWl0MTgxMjAwMzY0Ojg3NTI1MWJlZDJmNWZiZTU2NGUzMDI2YzBmZjZlYWFmMTU3MDg5MjM=</guid>
+            <pubDate>Tue, 15 Dec 2026 19:05:22 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/875251bed2f5fbe564e3026c0ff6eaaf15708923">chore(release): bump version to 26.12.15</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-color released v2.10.8]]></title>
+            <link>https://github.com/uiwjs/react-color/commit/8adbdc8dad49101ebce4088d74eaa665a3c8ab51</link>
+            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OjhhZGJkYzhkYWQ0OTEwMWViY2U0MDg4ZDc0ZWFhNjY1YTNjOGFiNTE=</guid>
+            <pubDate>Tue, 15 Dec 2026 18:53:33 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/8adbdc8dad49101ebce4088d74eaa665a3c8ab51">released v2.10.8</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/key-clicker released v2.11.0]]></title>
+            <link>https://github.com/jaywcjlove/key-clicker/commit/89f87fd498fd65f98b789fcf8590d9f9674a5551</link>
+            <guid>MDY6Q29tbWl0OTE1NDM1NjI3Ojg5Zjg3ZmQ0OThmZDY1Zjk4Yjc4OWZjZjg1OTBkOWY5Njc0YTU1NTE=</guid>
+            <pubDate>Tue, 15 Dec 2026 11:42:51 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/key-clicker/commit/89f87fd498fd65f98b789fcf8590d9f9674a5551">released v2.11.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/jumpro released v1.5.0]]></title>
+            <link>https://github.com/jaywcjlove/jumpro/commit/31fc0a9cb8938682e1a1d59b706a3cc09f565bf6</link>
+            <guid>MDY6Q29tbWl0MTQ3NDc0NjIxNTozMWZjMGE5Y2I4OTM4NjgyZTFhMWQ1OWI3MDZhM2NjMDlmNTY1YmY2</guid>
+            <pubDate>Tue, 15 Dec 2026 05:06:41 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/jumpro/commit/31fc0a9cb8938682e1a1d59b706a3cc09f565bf6">released v1.5.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
@@ -2013,70 +2053,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTA1ODI0NTA3NDpmODI5ZWEzMTQ4ZDExNjE0NDVhNzcwNzViNDZkMTZlYTM5YzM3YWQx</guid>
             <pubDate>Sat, 27 Jun 2026 17:21:10 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/vidcrop/commit/f829ea3148d1161445a77075b46d16ea39c37ad1">released v1.5.2</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.6.22]]></title>
-            <link>https://github.com/jaywcjlove/github-rank/commit/707d7f6cf2560c361543115ebae4e1b85ba64e3b</link>
-            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OjcwN2Q3ZjZjZjI1NjBjMzYxNTQzMTE1ZWJhZTRlMWI4NWJhNjRlM2I=</guid>
-            <pubDate>Mon, 22 Jun 2026 01:29:02 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/707d7f6cf2560c361543115ebae4e1b85ba64e3b">chore(release): bump version to 26.6.22</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/vidcrop released v1.5.1]]></title>
-            <link>https://github.com/jaywcjlove/vidcrop/commit/f603c061ff2eaf5732d2a66bead64aad93dd5552</link>
-            <guid>MDY6Q29tbWl0MTA1ODI0NTA3NDpmNjAzYzA2MWZmMmVhZjU3MzJkMmE2NmJlYWQ2NGFhZDkzZGQ1NTUy</guid>
-            <pubDate>Fri, 19 Jun 2026 00:06:47 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/vidcrop/commit/f603c061ff2eaf5732d2a66bead64aad93dd5552">released v1.5.1</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/homebrew-tap released v1.6.2]]></title>
-            <link>https://github.com/jaywcjlove/homebrew-tap/commit/bd8f8cf084256f0cf4cea774190b6d3e24f7ee9f</link>
-            <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDpiZDhmOGNmMDg0MjU2ZjBjZjRjZWE3NzQxOTBiNmQzZTI0ZjdlZTlm</guid>
-            <pubDate>Wed, 17 Jun 2026 08:09:42 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/homebrew-tap/commit/bd8f8cf084256f0cf4cea774190b6d3e24f7ee9f">released v1.6.2</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/vidwall-hub released v1.6.2]]></title>
-            <link>https://github.com/jaywcjlove/vidwall-hub/commit/df912462dd615ada2d7e4ebf65e370d066ebe9db</link>
-            <guid>MDY6Q29tbWl0MTA2NTQ1MDM0NzpkZjkxMjQ2MmRkNjE1YWRhMmQ3ZTRlYmY2NWUzNzBkMDY2ZWJlOWRi</guid>
-            <pubDate>Wed, 17 Jun 2026 07:47:38 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/vidwall-hub/commit/df912462dd615ada2d7e4ebf65e370d066ebe9db">released v1.6.2</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/scap released v1.3.0]]></title>
-            <link>https://github.com/jaywcjlove/scap/commit/dfed25d630ea7158694df5ceb5db0a9c659f38a4</link>
-            <guid>MDY6Q29tbWl0MTE1MzgxNjkyNzpkZmVkMjVkNjMwZWE3MTU4Njk0ZGY1Y2ViNWRiMGE5YzY1OWYzOGE0</guid>
-            <pubDate>Wed, 17 Jun 2026 07:36:38 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/scap/commit/dfed25d630ea7158694df5ceb5db0a9c659f38a4">released v1.3.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/homebrew-tap released v0.1.6 (spa)]]></title>
-            <link>https://github.com/jaywcjlove/homebrew-tap/commit/7357aa3ece35dab57d01029b0b7a3f024b7806f7</link>
-            <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDo3MzU3YWEzZWNlMzVkYWI1N2QwMTAyOWIwYjdhM2YwMjRiNzgwNmY3</guid>
-            <pubDate>Thu, 11 Jun 2026 04:39:38 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/homebrew-tap/commit/7357aa3ece35dab57d01029b0b7a3f024b7806f7">released v0.1.6 (spa)</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/vidcrop released v1.5.0]]></title>
-            <link>https://github.com/jaywcjlove/vidcrop/commit/9bf55365bfdb806a5c90ff4654fb8e2f40d03efa</link>
-            <guid>MDY6Q29tbWl0MTA1ODI0NTA3NDo5YmY1NTM2NWJmZGI4MDZhNWM5MGZmNDY1NGZiOGUyZjQwZDAzZWZh</guid>
-            <pubDate>Thu, 11 Jun 2026 01:29:37 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/vidcrop/commit/9bf55365bfdb806a5c90ff4654fb8e2f40d03efa">released v1.5.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/homebrew-tap released v0.1.2]]></title>
-            <link>https://github.com/jaywcjlove/homebrew-tap/commit/5cab74f8663e23a3aa0cd8d506cc008b352a69ce</link>
-            <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDo1Y2FiNzRmODY2M2UyM2EzYWEwY2Q4ZDUwNmNjMDA4YjM1MmE2OWNl</guid>
-            <pubDate>Wed, 10 Jun 2026 20:02:17 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/homebrew-tap/commit/5cab74f8663e23a3aa0cd8d506cc008b352a69ce">released v0.1.2</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
