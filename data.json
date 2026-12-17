@@ -1,14 +1,14 @@
 [
   {
-    "id": "MDY6Q29tbWl0MzgyMzI3NjY4OmRhZWZmYTMwMzNjMjc2YjFlZDhiNjMwZjE1ZDEzZWM4Y2NkYjdiZGM=",
+    "id": "MDY6Q29tbWl0MzgyMzI3NjY4OmQ1M2ZhNGEzYWY4YzIyNWMxY2IwYzAwNzA1OThkZjY1YzBjZmZiMTM=",
     "type": "commits",
-    "title": "released v2.10.9",
+    "title": "released v2.10.10 (#214)",
     "repo": "uiwjs/react-color",
-    "sha": "daeffa3033c276b1ed8b630f15d13ec8ccdb7bdc",
-    "url": "https://github.com/uiwjs/react-color/commit/daeffa3033c276b1ed8b630f15d13ec8ccdb7bdc",
-    "created_at": "2026-12-17T02:00:13.000+08:00",
+    "sha": "d53fa4a3af8c225c1cb0c0070598df65c0cffb13",
+    "url": "https://github.com/uiwjs/react-color/commit/d53fa4a3af8c225c1cb0c0070598df65c0cffb13",
+    "created_at": "2026-12-18T01:52:17.000+08:00",
     "state": "committer",
-    "version": "2.10.9"
+    "version": "2.10.10"
   },
   {
     "id": "MDY6Q29tbWl0MTQ3NDc0NjIxNTo4YTI2N2M5NmM5YjYyMGRkN2QyODRkMGMwNmM3M2FiNDljZjMwNWY4",

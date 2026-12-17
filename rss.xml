@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Thu, 17 Dec 2026 11:50:59 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 21:26:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -16,11 +16,11 @@
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[uiwjs/react-color released v2.10.9]]></title>
-            <link>https://github.com/uiwjs/react-color/commit/daeffa3033c276b1ed8b630f15d13ec8ccdb7bdc</link>
-            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OmRhZWZmYTMwMzNjMjc2YjFlZDhiNjMwZjE1ZDEzZWM4Y2NkYjdiZGM=</guid>
-            <pubDate>Wed, 16 Dec 2026 18:00:13 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/daeffa3033c276b1ed8b630f15d13ec8ccdb7bdc">released v2.10.9</a>]]></description>
+            <title><![CDATA[uiwjs/react-color released v2.10.10 (#214)]]></title>
+            <link>https://github.com/uiwjs/react-color/commit/d53fa4a3af8c225c1cb0c0070598df65c0cffb13</link>
+            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OmQ1M2ZhNGEzYWY4YzIyNWMxY2IwYzAwNzA1OThkZjY1YzBjZmZiMTM=</guid>
+            <pubDate>Thu, 17 Dec 2026 17:52:17 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/d53fa4a3af8c225c1cb0c0070598df65c0cffb13">released v2.10.10 (#214)</a>]]></description>
             <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
         </item>
         <item>
