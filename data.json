@@ -1,5 +1,27 @@
 [
   {
+    "id": "MDY6Q29tbWl0ODY4MDk4NTA4OjJmOTM5N2ViMjI0NGQ2NWJlMWRmY2Y5NmFkMzczNDBkNDJmMTE4ZGE=",
+    "type": "commits",
+    "title": "released v2.7.0",
+    "repo": "jaywcjlove/paste-quick",
+    "sha": "2f9397eb2244d65be1dfcf96ad37340d42f118da",
+    "url": "https://github.com/jaywcjlove/paste-quick/commit/2f9397eb2244d65be1dfcf96ad37340d42f118da",
+    "created_at": "2026-12-18T13:16:32.000+08:00",
+    "state": "committer",
+    "version": "2.7.0"
+  },
+  {
+    "id": "MDY6Q29tbWl0MTQ3NDc0NjIxNTo5OTRhM2MxMTYxNjk2MzlhNGYxYmRmYzI1NjRkNTY4OGMwMTE2Y2Rk",
+    "type": "commits",
+    "title": "released v1.7.0",
+    "repo": "jaywcjlove/jumpro",
+    "sha": "994a3c116169639a4f1bdfc2564d5688c0116cdd",
+    "url": "https://github.com/jaywcjlove/jumpro/commit/994a3c116169639a4f1bdfc2564d5688c0116cdd",
+    "created_at": "2026-12-18T13:07:45.000+08:00",
+    "state": "committer",
+    "version": "1.7.0"
+  },
+  {
     "id": "MDY6Q29tbWl0MzgyMzI3NjY4OmQ1M2ZhNGEzYWY4YzIyNWMxY2IwYzAwNzA1OThkZjY1YzBjZmZiMTM=",
     "type": "commits",
     "title": "released v2.10.10 (#214)",
@@ -2693,17 +2715,6 @@
     "created_at": "2026-07-03T12:28:21.000+08:00",
     "state": "committer",
     "version": "1.8.0"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTgxMjAwMzY0Ojg1OWZjMTc5NDQ4NGNiNjY4YWMzNTkwMGJiYjEwZmNiZTJhNTIwYjc=",
-    "type": "commits",
-    "title": "chore(release): bump version to 26.7.1",
-    "repo": "jaywcjlove/github-rank",
-    "sha": "859fc1794484cb668ac35900bbb10fcbe2a520b7",
-    "url": "https://github.com/jaywcjlove/github-rank/commit/859fc1794484cb668ac35900bbb10fcbe2a520b7",
-    "created_at": "2026-07-01T01:27:01.000Z",
-    "state": "committer",
-    "version": "26.7.1"
   },
   {
     "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDpkZWY0ZGIyNDg4YTA5OTNkMjg3YjBjMzk1MTliMjc3MjkyZDMxOTVh",
