@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0ODY4MDk4NTA4OjJhYjg4NDMzN2M4MzcyYzI3MmE0ZDQ5NDI3NjE4MDcyNTY5ZDJjZTY=",
+    "type": "commits",
+    "title": "released v2.8.0",
+    "repo": "jaywcjlove/paste-quick",
+    "sha": "2ab884337c8372c272a4d49427618072569d2ce6",
+    "url": "https://github.com/jaywcjlove/paste-quick/commit/2ab884337c8372c272a4d49427618072569d2ce6",
+    "created_at": "2026-12-19T22:08:51.000+08:00",
+    "state": "committer",
+    "version": "2.8.0"
+  },
+  {
     "id": "MDY6Q29tbWl0MTQ3NDc0NjIxNTo3MmVjYzhkOGUzOTIzMTJiOTQ3NmQwZDFhZDFhODc0ZTU5YjA4MGVi",
     "type": "commits",
     "title": "released v1.8.0",

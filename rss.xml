@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Sat, 19 Dec 2026 10:56:01 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 20:25:50 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,14 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[jaywcjlove/paste-quick released v2.8.0]]></title>
+            <link>https://github.com/jaywcjlove/paste-quick/commit/2ab884337c8372c272a4d49427618072569d2ce6</link>
+            <guid>MDY6Q29tbWl0ODY4MDk4NTA4OjJhYjg4NDMzN2M4MzcyYzI3MmE0ZDQ5NDI3NjE4MDcyNTY5ZDJjZTY=</guid>
+            <pubDate>Sat, 19 Dec 2026 14:08:51 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/paste-quick/commit/2ab884337c8372c272a4d49427618072569d2ce6">released v2.8.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/jumpro released v1.8.0]]></title>
             <link>https://github.com/jaywcjlove/jumpro/commit/72ecc8d8e392312b9476d0d1ad1a874e59b080eb</link>
