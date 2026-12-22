@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Mon, 21 Dec 2026 23:44:37 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 12:54:14 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,14 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.12.22]]></title>
+            <link>https://github.com/jaywcjlove/github-rank/commit/1e5a277325480087c861ebf6e25812adf6a4fce9</link>
+            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OjFlNWEyNzczMjU0ODAwODdjODYxZWJmNmUyNTgxMmFkZjZhNGZjZTk=</guid>
+            <pubDate>Tue, 22 Dec 2026 06:13:37 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/1e5a277325480087c861ebf6e25812adf6a4fce9">chore(release): bump version to 26.12.22</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/idoc released v2.0.0]]></title>
             <link>https://github.com/jaywcjlove/idoc/commit/3e493ff6a242545cb412e30d69afafe04fd59448</link>
@@ -2037,22 +2045,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTI5MDgyMjI5MzphYzYwOGNkZDdjNWE4YTIyYmE2NTU5YmVlYmEwNWY4MWNiM2QyYjc4</guid>
             <pubDate>Mon, 06 Jul 2026 22:04:50 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/linkly/commit/ac608cdd7c5a8a22ba6559beeba05f81cb3d2b78">released v1.1.8</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/homebrew-tap released v1.1.7 (linkly)]]></title>
-            <link>https://github.com/jaywcjlove/homebrew-tap/commit/9e1ec8240738d0850cda60f8991ecf4854dcea74</link>
-            <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDo5ZTFlYzgyNDA3MzhkMDg1MGNkYTYwZjg5OTFlY2Y0ODU0ZGNlYTc0</guid>
-            <pubDate>Mon, 06 Jul 2026 16:07:35 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/homebrew-tap/commit/9e1ec8240738d0850cda60f8991ecf4854dcea74">released v1.1.7 (linkly)</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/linkly released v1.1.7]]></title>
-            <link>https://github.com/jaywcjlove/linkly/commit/94c2994c7a057bc0fb34353421d2ad540d813966</link>
-            <guid>MDY6Q29tbWl0MTI5MDgyMjI5Mzo5NGMyOTk0YzdhMDU3YmMwZmIzNDM1MzQyMWQyYWQ1NDBkODEzOTY2</guid>
-            <pubDate>Mon, 06 Jul 2026 15:54:04 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/linkly/commit/94c2994c7a057bc0fb34353421d2ad540d813966">released v1.1.7</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>

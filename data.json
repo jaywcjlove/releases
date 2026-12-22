@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0MTgxMjAwMzY0OjFlNWEyNzczMjU0ODAwODdjODYxZWJmNmUyNTgxMmFkZjZhNGZjZTk=",
+    "type": "commits",
+    "title": "chore(release): bump version to 26.12.22",
+    "repo": "jaywcjlove/github-rank",
+    "sha": "1e5a277325480087c861ebf6e25812adf6a4fce9",
+    "url": "https://github.com/jaywcjlove/github-rank/commit/1e5a277325480087c861ebf6e25812adf6a4fce9",
+    "created_at": "2026-12-22T06:13:37.000Z",
+    "state": "committer",
+    "version": "26.12.22"
+  },
+  {
     "id": "MDY6Q29tbWl0NDIzODEwNjc6M2U0OTNmZjZhMjQyNTQ1Y2I0MTJlMzBkNjlhZmFmZTA0ZmQ1OTQ0OA==",
     "type": "commits",
     "title": "released v2.0.0",
@@ -2726,28 +2737,6 @@
     "created_at": "2026-07-07T06:04:50.000+08:00",
     "state": "committer",
     "version": "1.1.8"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTE2NzYwMzkxNDo5ZTFlYzgyNDA3MzhkMDg1MGNkYTYwZjg5OTFlY2Y0ODU0ZGNlYTc0",
-    "type": "commits",
-    "title": "released v1.1.7 (linkly)",
-    "repo": "jaywcjlove/homebrew-tap",
-    "sha": "9e1ec8240738d0850cda60f8991ecf4854dcea74",
-    "url": "https://github.com/jaywcjlove/homebrew-tap/commit/9e1ec8240738d0850cda60f8991ecf4854dcea74",
-    "created_at": "2026-07-07T00:07:35.000+08:00",
-    "state": "committer",
-    "version": "1.1.7"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTI5MDgyMjI5Mzo5NGMyOTk0YzdhMDU3YmMwZmIzNDM1MzQyMWQyYWQ1NDBkODEzOTY2",
-    "type": "commits",
-    "title": "released v1.1.7",
-    "repo": "jaywcjlove/linkly",
-    "sha": "94c2994c7a057bc0fb34353421d2ad540d813966",
-    "url": "https://github.com/jaywcjlove/linkly/commit/94c2994c7a057bc0fb34353421d2ad540d813966",
-    "created_at": "2026-07-06T23:54:04.000+08:00",
-    "state": "committer",
-    "version": "1.1.7"
   },
   {
     "id": 4121004782,
