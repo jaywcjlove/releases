@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0MzU4MzMxNzc6ZjhiYTRkZjQ4OWE0ODI2YTgwYjIxYjNkMTNhNTg3NGMwMDM5NjNiOA==",
+    "type": "commits",
+    "title": "released v4.1.5",
+    "repo": "jaywcjlove/hotkeys-js",
+    "sha": "f8ba4df489a4826a80b21b3d13a5874c003963b8",
+    "url": "https://github.com/jaywcjlove/hotkeys-js/commit/f8ba4df489a4826a80b21b3d13a5874c003963b8",
+    "created_at": "2026-12-23T14:29:18.000+08:00",
+    "state": "committer",
+    "version": "4.1.5"
+  },
+  {
     "id": "MDY6Q29tbWl0MTgxMjAwMzY0OjFlNWEyNzczMjU0ODAwODdjODYxZWJmNmUyNTgxMmFkZjZhNGZjZTk=",
     "type": "commits",
     "title": "chore(release): bump version to 26.12.22",
@@ -2717,17 +2728,6 @@
     "version": "4.25.11"
   },
   {
-    "id": "MDY6Q29tbWl0MTE2NzYwMzkxNDoxOWY4ZGI3ZjQ1MDE4YzFlM2E4ZGMzMjBhMmJlYjJmNTcwZTgxZjFj",
-    "type": "commits",
-    "title": "released v1.1.8 (linkly)",
-    "repo": "jaywcjlove/homebrew-tap",
-    "sha": "19f8db7f45018c1e3a8dc320a2beb2f570e81f1c",
-    "url": "https://github.com/jaywcjlove/homebrew-tap/commit/19f8db7f45018c1e3a8dc320a2beb2f570e81f1c",
-    "created_at": "2026-07-07T06:37:21.000+08:00",
-    "state": "committer",
-    "version": "1.1.8"
-  },
-  {
     "id": "MDY6Q29tbWl0MTI5MDgyMjI5MzphYzYwOGNkZDdjNWE4YTIyYmE2NTU5YmVlYmEwNWY4MWNiM2QyYjc4",
     "type": "commits",
     "title": "released v1.1.8",
@@ -2912,7 +2912,7 @@
     "created_at": "2025-06-24T13:25:02Z",
     "state": "merged",
     "number": 6,
-    "stars": "545"
+    "stars": "546"
   },
   {
     "id": 2526870275,
