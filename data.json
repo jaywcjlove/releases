@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0MzgyMzI3NjY4OjdkOWE5Y2IyYTBkZWQ3NDUzOGFmOGQ3ZDU5MDkxZTc0MDg2YjViOTA=",
+    "type": "commits",
+    "title": "released v2.10.15",
+    "repo": "uiwjs/react-color",
+    "sha": "7d9a9cb2a0ded74538af8d7d59091e74086b5b90",
+    "url": "https://github.com/uiwjs/react-color/commit/7d9a9cb2a0ded74538af8d7d59091e74086b5b90",
+    "created_at": "2026-12-27T21:44:12.000+08:00",
+    "state": "committer",
+    "version": "2.10.15"
+  },
+  {
     "id": "MDY6Q29tbWl0MTM5Mzg3MDI4Ojc4ODI5ZmFiZDYyMWRjNGY4MjIzZDJhMjE1NTUyNzc3NTdhOWIwZjY=",
     "type": "commits",
     "title": "released v4.25.16",
@@ -2759,17 +2770,6 @@
     "created_at": "2026-07-15T19:28:37.000+08:00",
     "state": "committer",
     "version": "3.4.0"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTEwNzgxNDE2NTo0OGViYjliYTJiN2QzZDA4YTY3ZTljNGU5OGViYzQxYTQ2ZjYzNjRh",
-    "type": "commits",
-    "title": "released v1.6.0",
-    "repo": "jaywcjlove/deskmark",
-    "sha": "48ebb9ba2b7d3d08a67e9c4e98ebc41a46f6364a",
-    "url": "https://github.com/jaywcjlove/deskmark/commit/48ebb9ba2b7d3d08a67e9c4e98ebc41a46f6364a",
-    "created_at": "2026-07-15T00:24:09.000+08:00",
-    "state": "committer",
-    "version": "1.6.0"
   },
   {
     "id": 4121004782,
