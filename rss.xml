@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Sat, 26 Dec 2026 21:00:54 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 11:57:51 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,38 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/react-codemirror released v4.25.16]]></title>
+            <link>https://github.com/uiwjs/react-codemirror/commit/78829fabd621dc4f8223d2a21555277757a9b0f6</link>
+            <guid>MDY6Q29tbWl0MTM5Mzg3MDI4Ojc4ODI5ZmFiZDYyMWRjNGY4MjIzZDJhMjE1NTUyNzc3NTdhOWIwZjY=</guid>
+            <pubDate>Sun, 27 Dec 2026 10:19:13 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-codemirror/commit/78829fabd621dc4f8223d2a21555277757a9b0f6">released v4.25.16</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-color released v2.10.14]]></title>
+            <link>https://github.com/uiwjs/react-color/commit/7aa7a2dc664e296dcac0b8099310a4865cbb4120</link>
+            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OjdhYTdhMmRjNjY0ZTI5NmRjYWMwYjgwOTkzMTBhNDg2NWNiYjQxMjA=</guid>
+            <pubDate>Sun, 27 Dec 2026 10:05:28 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/7aa7a2dc664e296dcac0b8099310a4865cbb4120">released v2.10.14</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[DEEIX-AI/winc-registry Register open.on-github 1.2.2]]></title>
+            <link>https://github.com/DEEIX-AI/winc-registry/pull/83</link>
+            <guid>7300668452</guid>
+            <pubDate>Sun, 27 Dec 2026 00:16:52 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/DEEIX-AI/winc-registry/pull/83">Register open.on-github 1.2.2</a>]]></description>
+            <enclosure url="https://github.com/DEEIX-AI.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/mousio released v3.5.0]]></title>
+            <link>https://github.com/jaywcjlove/mousio/commit/18b00b2921c7a6b9c220fad26af2a554eec7a390</link>
+            <guid>MDY6Q29tbWl0OTk1NDI4MjY0OjE4YjAwYjI5MjFjN2E2YjljMjIwZmFkMjZhZjJhNTU0ZWVjN2EzOTA=</guid>
+            <pubDate>Sat, 26 Dec 2026 22:54:09 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/mousio/commit/18b00b2921c7a6b9c220fad26af2a554eec7a390">released v3.5.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[uiwjs/react-color released v2.10.13]]></title>
             <link>https://github.com/uiwjs/react-color/commit/166fe513d4da30bd31d19ec49a53f05ff18e8387</link>
@@ -668,6 +700,14 @@ on keyup. Track releases independently and bind onKeyDown to keydown only.</a>]]
             <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
         </item>
         <item>
+            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.11.8]]></title>
+            <link>https://github.com/jaywcjlove/github-rank/commit/c9f1896064b4e813d2f6c813efb675f7d85974a4</link>
+            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OmM5ZjE4OTYwNjRiNGU4MTNkMmY2YzgxM2VmYjY3NWY3ZDg1OTc0YTQ=</guid>
+            <pubDate>Sun, 08 Nov 2026 05:12:58 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/c9f1896064b4e813d2f6c813efb675f7d85974a4">chore(release): bump version to 26.11.8</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
             <title><![CDATA[jaywcjlove/hotkeys-js released v4.1.2 (#558)]]></title>
             <link>https://github.com/jaywcjlove/hotkeys-js/commit/5070f7952db60570371fb72163f5aedaf95e65bb</link>
             <guid>MDY6Q29tbWl0MzU4MzMxNzc6NTA3MGY3OTUyZGI2MDU3MDM3MWZiNzIxNjNmNWFlZGFmOTVlNjViYg==</guid>
@@ -752,12 +792,36 @@ The app lowered its deployment target to macOS 14 in jryang1997/MenuBarMijia@53d
             <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
         </item>
         <item>
+            <title><![CDATA[jaywcjlove/hotkeys-js released v4.0.10 (#551)]]></title>
+            <link>https://github.com/jaywcjlove/hotkeys-js/commit/41d3172b10a2718cfac57e104e279d11e5485e5c</link>
+            <guid>MDY6Q29tbWl0MzU4MzMxNzc6NDFkMzE3MmIxMGEyNzE4Y2ZhYzU3ZTEwNGUyNzlkMTFlNTQ4NWU1Yw==</guid>
+            <pubDate>Sun, 01 Nov 2026 09:25:03 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/hotkeys-js/commit/41d3172b10a2718cfac57e104e279d11e5485e5c">released v4.0.10 (#551)</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-md-editor released v4.2.1 (#551)]]></title>
+            <link>https://github.com/uiwjs/react-md-editor/commit/bb53e09e1ac49c7efa98d6042e94230da8330f01</link>
+            <guid>MDY6Q29tbWl0MjAzMDgyMTQ1OmJiNTNlMDllMWFjNDljN2VmYTk4ZDYwNDJlOTQyMzBkYTgzMzBmMDE=</guid>
+            <pubDate>Sun, 01 Nov 2026 09:22:24 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-md-editor/commit/bb53e09e1ac49c7efa98d6042e94230da8330f01">released v4.2.1 (#551)</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
             <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.11.1]]></title>
             <link>https://github.com/jaywcjlove/github-rank/commit/2d45b681f3e0c098bcc55e6f785b1fb9549858f1</link>
             <guid>MDY6Q29tbWl0MTgxMjAwMzY0OjJkNDViNjgxZjNlMGMwOThiY2M1NWU2Zjc4NWIxZmI5NTQ5ODU4ZjE=</guid>
             <pubDate>Sun, 01 Nov 2026 05:09:20 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/2d45b681f3e0c098bcc55e6f785b1fb9549858f1">chore(release): bump version to 26.11.1</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-md-editor released v4.2.0 (#722)]]></title>
+            <link>https://github.com/uiwjs/react-md-editor/commit/ca14ff11e34db77c95cdb9e49419717eb66b249e</link>
+            <guid>MDY6Q29tbWl0MjAzMDgyMTQ1OmNhMTRmZjExZTM0ZGI3N2M5NWNkYjllNDk0MTk3MTdlYjY2YjI0OWU=</guid>
+            <pubDate>Sat, 31 Oct 2026 00:07:02 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-md-editor/commit/ca14ff11e34db77c95cdb9e49419717eb66b249e">released v4.2.0 (#722)</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
         </item>
         <item>
             <title><![CDATA[jaywcjlove/homebrew-tap released v2.0.1 (vidwall-hub)]]></title>
@@ -1144,6 +1208,14 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
+            <title><![CDATA[jaywcjlove/create-custom-symbols released v3.3.0]]></title>
+            <link>https://github.com/jaywcjlove/create-custom-symbols/commit/7b52399eb32b302f0640b4cfd6b2b421ff313d47</link>
+            <guid>MDY6Q29tbWl0Nzc5NTk5Mjc1OjdiNTIzOTllYjMyYjMwMmYwNjQwYjRjZmQ2YjJiNDIxZmYzMTNkNDc=</guid>
+            <pubDate>Fri, 18 Sep 2026 08:42:52 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/create-custom-symbols/commit/7b52399eb32b302f0640b4cfd6b2b421ff313d47">released v3.3.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
             <title><![CDATA[jaywcjlove/regex-mate released v5.0.0]]></title>
             <link>https://github.com/jaywcjlove/regex-mate/commit/5f23082ec2da59eda4e9208aeb0a42c7dcfdbd4e</link>
             <guid>MDY6Q29tbWl0Nzc2NTM3NzA3OjVmMjMwODJlYzJkYTU5ZWRhNGU5MjA4YWViMGE0MmM3ZGNmZGJkNGU=</guid>
@@ -1269,6 +1341,14 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0OTgwODM2NjE4Ojc1Nzg2ZGRjYjBhY2YzMmI0N2RhMjhjODBiMGYxMmNhNDYwZDI5NDU=</guid>
             <pubDate>Fri, 11 Sep 2026 00:49:19 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/musicer/commit/75786ddcb0acf32b47da28c80b0f12ca460d2945">released v3.10.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/mousio released v3.3.0]]></title>
+            <link>https://github.com/jaywcjlove/mousio/commit/957817a5e4d5c4a17ddaa344b28b0d96677628dd</link>
+            <guid>MDY6Q29tbWl0OTk1NDI4MjY0Ojk1NzgxN2E1ZTRkNWM0YTE3ZGRhYTM0NGIyOGIwZDk2Njc3NjI4ZGQ=</guid>
+            <pubDate>Thu, 10 Sep 2026 10:32:34 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/mousio/commit/957817a5e4d5c4a17ddaa344b28b0d96677628dd">released v3.3.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
@@ -1920,14 +2000,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[jaywcjlove/copybook-generator Released v1.12.0]]></title>
-            <link>https://github.com/jaywcjlove/copybook-generator/commit/32d78976109c4918237539a69d0598b8f0da2239</link>
-            <guid>MDY6Q29tbWl0ODEzOTg3MDk0OjMyZDc4OTc2MTA5YzQ5MTgyMzc1MzlhNjlkMDU5OGI4ZjBkYTIyMzk=</guid>
-            <pubDate>Sun, 19 Jul 2026 02:05:31 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/copybook-generator/commit/32d78976109c4918237539a69d0598b8f0da2239">Released v1.12.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
             <title><![CDATA[jaywcjlove/dock-lift released v1.2.0]]></title>
             <link>https://github.com/jaywcjlove/dock-lift/commit/20710a35a77a33e7f9b8d38e8b2ca5786bbf281e</link>
             <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjoyMDcxMGEzNWE3N2EzM2U3ZjliOGQzOGU4YjJjYTU3ODZiYmYyODFl</guid>
@@ -1997,14 +2069,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTEwNzgxNDE2NTo0OGViYjliYTJiN2QzZDA4YTY3ZTljNGU5OGViYzQxYTQ2ZjYzNjRh</guid>
             <pubDate>Tue, 14 Jul 2026 16:24:09 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/deskmark/commit/48ebb9ba2b7d3d08a67e9c4e98ebc41a46f6364a">released v1.6.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/rightmenu-master released v4.7.0]]></title>
-            <link>https://github.com/jaywcjlove/rightmenu-master/commit/a5187be06368f01a1afa2fc23150e9945d862a43</link>
-            <guid>MDY6Q29tbWl0ODc3MTUwMDI1OmE1MTg3YmUwNjM2OGYwMWExYWZhMmZjMjMxNTBlOTk0NWQ4NjJhNDM=</guid>
-            <pubDate>Tue, 14 Jul 2026 12:39:14 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/rightmenu-master/commit/a5187be06368f01a1afa2fc23150e9945d862a43">released v4.7.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
@@ -2301,22 +2365,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>911688987</guid>
             <pubDate>Fri, 04 Jun 2021 16:58:21 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/brillout/awesome-react-components/pull/301">Add react-heat-map</a>]]></description>
-            <enclosure url="https://github.com/brillout.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[forksss/awesome-react-components Merge pull request #300 from forksss/master]]></title>
-            <link>https://github.com/forksss/awesome-react-components/pull/1</link>
-            <guid>911687407</guid>
-            <pubDate>Fri, 04 Jun 2021 16:55:48 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/forksss/awesome-react-components/pull/1">Merge pull request #300 from forksss/master</a>]]></description>
-            <enclosure url="https://github.com/forksss.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[brillout/awesome-react-components Add react-md-editor]]></title>
-            <link>https://github.com/brillout/awesome-react-components/pull/300</link>
-            <guid>911585415</guid>
-            <pubDate>Fri, 04 Jun 2021 15:00:13 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/brillout/awesome-react-components/pull/300">Add react-md-editor</a>]]></description>
             <enclosure url="https://github.com/brillout.png" length="0" type="image/png"/>
         </item>
     </channel>
