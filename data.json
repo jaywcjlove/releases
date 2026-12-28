@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0MTUxMzEzNzY1NDoyOTNmODVkM2I2YWIzZjQ0ZDNlNzFlM2QzZGYzNmM3ZTgzYmIxN2Jl",
+    "type": "commits",
+    "title": "chore: Pin native-v1.3.0 release archives in the plugin manifest\n\nThe registry needs the six ZIP URLs, sizes, and SHA-256 digests before it can accept the code plugin.",
+    "repo": "jaywcjlove/winc-open-on-github",
+    "sha": "293f85d3b6ab3f44d3e71e3d3df36c7e83bb17be",
+    "url": "https://github.com/jaywcjlove/winc-open-on-github/commit/293f85d3b6ab3f44d3e71e3d3df36c7e83bb17be",
+    "created_at": "2026-12-28T10:23:17.000+08:00",
+    "state": "committer",
+    "version": "1.3.0"
+  },
+  {
     "id": "MDY6Q29tbWl0MzgyMzI3NjY4OjdkOWE5Y2IyYTBkZWQ3NDUzOGFmOGQ3ZDU5MDkxZTc0MDg2YjViOTA=",
     "type": "commits",
     "title": "released v2.10.15",
@@ -36,12 +47,12 @@
     "id": 7300668452,
     "type": "Organization",
     "repo": "DEEIX-AI/winc-registry",
-    "title": "Register open.on-github 1.2.2",
+    "title": "Register jaywcjlove.open-on-github 1.3.0",
     "url": "https://github.com/DEEIX-AI/winc-registry/pull/83",
     "created_at": "2026-12-27T00:16:52Z",
     "state": "open",
     "number": 83,
-    "stars": "5"
+    "stars": "6"
   },
   {
     "id": "MDY6Q29tbWl0OTk1NDI4MjY0OjE4YjAwYjI5MjFjN2E2YjljMjIwZmFkMjZhZjJhNTU0ZWVjN2EzOTA=",
@@ -2671,17 +2682,6 @@
     "created_at": "2026-07-20T09:23:48.000+08:00",
     "state": "committer",
     "version": "1.6.0"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTEyNjg5NjA0MDo1OGE1YmM5ODMyMWRkY2U4NGFiNjM3ZjE1YmIwZTAzMGY4N2FkYjNm",
-    "type": "commits",
-    "title": "released v1.1.0",
-    "repo": "jaywcjlove/screen-test",
-    "sha": "58a5bc98321ddce84ab637f15bb0e030f87adb3f",
-    "url": "https://github.com/jaywcjlove/screen-test/commit/58a5bc98321ddce84ab637f15bb0e030f87adb3f",
-    "created_at": "2026-07-19T12:12:19.000+08:00",
-    "state": "committer",
-    "version": "1.1.0"
   },
   {
     "id": "MDY6Q29tbWl0MTMwMjk3NTMwMjoyMDcxMGEzNWE3N2EzM2U3ZjliOGQzOGU4YjJjYTU3ODZiYmYyODFl",
