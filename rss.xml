@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Mon, 28 Dec 2026 14:42:42 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 01:11:46 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,30 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/react-md-editor released v4.2.9]]></title>
+            <link>https://github.com/uiwjs/react-md-editor/commit/43fda5faf0efbf655e6f1762cd94f41c28f37753</link>
+            <guid>MDY6Q29tbWl0MjAzMDgyMTQ1OjQzZmRhNWZhZjBlZmJmNjU1ZTZmMTc2MmNkOTRmNDFjMjhmMzc3NTM=</guid>
+            <pubDate>Mon, 28 Dec 2026 17:37:28 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-md-editor/commit/43fda5faf0efbf655e6f1762cd94f41c28f37753">released v4.2.9</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/hotkeys-js released v4.1.6]]></title>
+            <link>https://github.com/jaywcjlove/hotkeys-js/commit/e77f830fdf89360233a6943d564217641e1803dd</link>
+            <guid>MDY6Q29tbWl0MzU4MzMxNzc6ZTc3ZjgzMGZkZjg5MzYwMjMzYTY5NDNkNTY0MjE3NjQxZTE4MDNkZA==</guid>
+            <pubDate>Mon, 28 Dec 2026 17:20:50 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/hotkeys-js/commit/e77f830fdf89360233a6943d564217641e1803dd">released v4.1.6</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-color released v2.10.16]]></title>
+            <link>https://github.com/uiwjs/react-color/commit/9e850a2e5576b6e3cdcf9411b9526248a2211f73</link>
+            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OjllODUwYTJlNTU3NmI2ZTNjZGNmOTQxMWI5NTI2MjQ4YTIyMTFmNzM=</guid>
+            <pubDate>Mon, 28 Dec 2026 17:01:47 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/9e850a2e5576b6e3cdcf9411b9526248a2211f73">released v2.10.16</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/winc-open-on-github chore: Pin native-v1.3.0 release archives in the plugin manifest
 
@@ -2017,54 +2041,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjoyMDcxMGEzNWE3N2EzM2U3ZjliOGQzOGU4YjJjYTU3ODZiYmYyODFl</guid>
             <pubDate>Fri, 17 Jul 2026 15:49:35 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/dock-lift/commit/20710a35a77a33e7f9b8d38e8b2ca5786bbf281e">released v1.2.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/homebrew-tap released v1.1.0 (mousio-hint)]]></title>
-            <link>https://github.com/jaywcjlove/homebrew-tap/commit/d0cc1a80ede67b3626aca721722b182790cbc593</link>
-            <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDpkMGNjMWE4MGVkZTY3YjM2MjZhY2E3MjE3MjJiMTgyNzkwY2JjNTkz</guid>
-            <pubDate>Fri, 17 Jul 2026 15:44:19 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/homebrew-tap/commit/d0cc1a80ede67b3626aca721722b182790cbc593">released v1.1.0 (mousio-hint)</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/dock-lift released v1.1.0]]></title>
-            <link>https://github.com/jaywcjlove/dock-lift/commit/2c8f5c9604dd96820d9e326c28192a8966f2df06</link>
-            <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjoyYzhmNWM5NjA0ZGQ5NjgyMGQ5ZTMyNmMyODE5MmE4OTY2ZjJkZjA2</guid>
-            <pubDate>Fri, 17 Jul 2026 15:40:36 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/dock-lift/commit/2c8f5c9604dd96820d9e326c28192a8966f2df06">released v1.1.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/homebrew-tap released v1.6.3 (vidwall-hub)]]></title>
-            <link>https://github.com/jaywcjlove/homebrew-tap/commit/4a3cfdd5b1ac1d5ac943cac83392455dcfa1a9e4</link>
-            <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDo0YTNjZmRkNWIxYWMxZDVhYzk0M2NhYzgzMzkyNDU1ZGNmYTFhOWU0</guid>
-            <pubDate>Fri, 17 Jul 2026 11:19:37 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/homebrew-tap/commit/4a3cfdd5b1ac1d5ac943cac83392455dcfa1a9e4">released v1.6.3 (vidwall-hub)</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/vidwall-hub released v1.6.3]]></title>
-            <link>https://github.com/jaywcjlove/vidwall-hub/commit/12300f6cf0c94f64fa305335761f801d699fc480</link>
-            <guid>MDY6Q29tbWl0MTA2NTQ1MDM0NzoxMjMwMGY2Y2YwYzk0ZjY0ZmEzMDUzMzU3NjFmODAxZDY5OWZjNDgw</guid>
-            <pubDate>Fri, 17 Jul 2026 11:15:46 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/vidwall-hub/commit/12300f6cf0c94f64fa305335761f801d699fc480">released v1.6.3</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/dock-lift released v1.0.0]]></title>
-            <link>https://github.com/jaywcjlove/dock-lift/commit/7aed9d91277bef002955ab5710869058727b1590</link>
-            <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjo3YWVkOWQ5MTI3N2JlZjAwMjk1NWFiNTcxMDg2OTA1ODcyN2IxNTkw</guid>
-            <pubDate>Fri, 17 Jul 2026 02:43:56 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/dock-lift/commit/7aed9d91277bef002955ab5710869058727b1590">released v1.0.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/keyzer released v1.2.0]]></title>
-            <link>https://github.com/jaywcjlove/keyzer/commit/1721b299768ffe555d1ca58baf1e72d8e2f7022e</link>
-            <guid>MDY6Q29tbWl0MTA4NjU2ODg2NToxNzIxYjI5OTc2OGZmZTU1NWQxY2E1OGJhZjFlNzJkOGUyZjcwMjJl</guid>
-            <pubDate>Wed, 15 Jul 2026 15:42:25 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/keyzer/commit/1721b299768ffe555d1ca58baf1e72d8e2f7022e">released v1.2.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
