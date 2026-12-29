@@ -1,5 +1,16 @@
 [
   {
+    "id": "MDY6Q29tbWl0MTM5Mzg3MDI4OjA2NmRiNGE4MTRhN2FjY2I2ZGUyYTg4ZDhlMWJlNDlkYjAyODAyYjM=",
+    "type": "commits",
+    "title": "released v4.25.19",
+    "repo": "uiwjs/react-codemirror",
+    "sha": "066db4a814a7accb6de2a88d8e1be49db02802b3",
+    "url": "https://github.com/uiwjs/react-codemirror/commit/066db4a814a7accb6de2a88d8e1be49db02802b3",
+    "created_at": "2026-12-30T03:06:12.000+08:00",
+    "state": "committer",
+    "version": "4.25.19"
+  },
+  {
     "id": "MDY6Q29tbWl0MzU4MzMxNzc6ZGViZTBiYTQzMWNhYTUyMjE5ZmJlY2Y1N2RmOGY3OGIxMDU5NGZlNQ==",
     "type": "commits",
     "title": "released v4.1.8",
