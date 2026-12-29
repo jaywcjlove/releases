@@ -1,5 +1,60 @@
 [
   {
+    "id": "MDY6Q29tbWl0MzU4MzMxNzc6ZGViZTBiYTQzMWNhYTUyMjE5ZmJlY2Y1N2RmOGY3OGIxMDU5NGZlNQ==",
+    "type": "commits",
+    "title": "released v4.1.8",
+    "repo": "jaywcjlove/hotkeys-js",
+    "sha": "debe0ba431caa52219fbecf57df8f78b10594fe5",
+    "url": "https://github.com/jaywcjlove/hotkeys-js/commit/debe0ba431caa52219fbecf57df8f78b10594fe5",
+    "created_at": "2026-12-30T01:40:23.000+08:00",
+    "state": "committer",
+    "version": "4.1.8"
+  },
+  {
+    "id": "MDY6Q29tbWl0MTQ4ODg4MTU5OjkzOGEyMTcxYWUxM2JlM2FkNmY1MmYxM2Y3ZWQ4Mzc3NmE0Y2ExZTk=",
+    "type": "commits",
+    "title": "released v6.7.0",
+    "repo": "jaywcjlove/svgtofont",
+    "sha": "938a2171ae13be3ad6f52f13f7ed83776a4ca1e9",
+    "url": "https://github.com/jaywcjlove/svgtofont/commit/938a2171ae13be3ad6f52f13f7ed83776a4ca1e9",
+    "created_at": "2026-12-30T01:38:00.000+08:00",
+    "state": "committer",
+    "version": "6.7.0"
+  },
+  {
+    "id": "MDY6Q29tbWl0MjAzMDgyMTQ1OmY1Nzc3Y2IxMDhhYTExY2E4NWFmZDk0MmExNDRlZGYxNDQ4MDEzYzQ=",
+    "type": "commits",
+    "title": "released v4.2.11",
+    "repo": "uiwjs/react-md-editor",
+    "sha": "f5777cb108aa11ca85afd942a144edf1448013c4",
+    "url": "https://github.com/uiwjs/react-md-editor/commit/f5777cb108aa11ca85afd942a144edf1448013c4",
+    "created_at": "2026-12-30T00:45:10.000+08:00",
+    "state": "committer",
+    "version": "4.2.11"
+  },
+  {
+    "id": "MDY6Q29tbWl0MTA4NDAzNDEzOjE0NWI3YzMzMDc1NjJhODY2ZTBlZjIzNjljNTFlM2MzYjU2ZThkZjM=",
+    "type": "commits",
+    "title": "released v4.22.7",
+    "repo": "uiwjs/uiw",
+    "sha": "145b7c3307562a866e0ef2369c51e3c3b56e8df3",
+    "url": "https://github.com/uiwjs/uiw/commit/145b7c3307562a866e0ef2369c51e3c3b56e8df3",
+    "created_at": "2026-12-30T00:34:20.000+08:00",
+    "state": "committer",
+    "version": "4.22.7"
+  },
+  {
+    "id": "MDY6Q29tbWl0MTUwNTMwMTc5OToyZDJkOTY3N2Y0NGE1MDBhNmJiNDcxNTBiY2Q2M2ZhZjc5NzAxZjEx",
+    "type": "commits",
+    "title": "released v1.0.0",
+    "repo": "jaywcjlove/storbit",
+    "sha": "2d2d9677f44a500a6bb47150bcd63faf79701f11",
+    "url": "https://github.com/jaywcjlove/storbit/commit/2d2d9677f44a500a6bb47150bcd63faf79701f11",
+    "created_at": "2026-12-29T23:27:39.000+08:00",
+    "state": "committer",
+    "version": "1.0.0"
+  },
+  {
     "id": "MDY6Q29tbWl0MzcyMDYxMjgwOjJkNmM3ZWU0NmE1MjRmZGM1ZmVhODg0YWRiZTgyYzY3NWIzZGI0Nzc=",
     "type": "commits",
     "title": "released v2.3.6",
@@ -61,7 +116,7 @@
     "title": "Update jaywcjlove.open-on-github to 1.3.1",
     "url": "https://github.com/DEEIX-AI/winc-registry/pull/154",
     "created_at": "2026-12-29T06:24:59Z",
-    "state": "open",
+    "state": "merged",
     "number": 154,
     "stars": "6"
   },
@@ -2750,17 +2805,6 @@
     "version": "1.8.0"
   },
   {
-    "id": "MDY6Q29tbWl0MTE2NzYwMzkxNDoxNzY1Yjg1MzEyNmMyZWM3OTQwYzY5MGYyMzc4YzQyNzQ1NzE2YzE3",
-    "type": "commits",
-    "title": "released v1.7.0(appi18n)",
-    "repo": "jaywcjlove/homebrew-tap",
-    "sha": "1765b853126c2ec7940c690f2378c42745716c17",
-    "url": "https://github.com/jaywcjlove/homebrew-tap/commit/1765b853126c2ec7940c690f2378c42745716c17",
-    "created_at": "2026-07-21T18:33:26.000+08:00",
-    "state": "committer",
-    "version": ""
-  },
-  {
     "id": "MDY6Q29tbWl0MTE2NTQ3MTQyNTo3ZTBlOGFjYjZiYzE2OTExMzAwOGQ3ODhjNjRhNTA1YWQxMGQ0NTky",
     "type": "commits",
     "title": "released v1.7.0",
@@ -2770,17 +2814,6 @@
     "created_at": "2026-07-21T17:53:47.000+08:00",
     "state": "committer",
     "version": "1.7.0"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTMwMjk3NTMwMjo5M2U3YmEzM2ZkMWI3MDRmYzk1ZGI2YmNhNmFiNmMyNzNiY2M5OTVh",
-    "type": "commits",
-    "title": "released v1.3.0 #1",
-    "repo": "jaywcjlove/dock-lift",
-    "sha": "93e7ba33fd1b704fc95db6bca6ab6c273bcc995a",
-    "url": "https://github.com/jaywcjlove/dock-lift/commit/93e7ba33fd1b704fc95db6bca6ab6c273bcc995a",
-    "created_at": "2026-07-21T13:48:23.000+08:00",
-    "state": "committer",
-    "version": "1.3.0"
   },
   {
     "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDphOGQ2NDAwOGUwZTM2YTNmNWQ2ZjlhMTk1YWEyMjI3YTIzNjFjY2Ni",
@@ -2803,17 +2836,6 @@
     "created_at": "2026-07-17T03:16:25.000+08:00",
     "state": "committer",
     "version": ""
-  },
-  {
-    "id": "MDY6Q29tbWl0NzY2MjI5OTc1OjUzNzU5MTVjNDVmNjU3OGM3ZmZiOGNiMzQwODZiYzZlZDRmNDc2OGI=",
-    "type": "commits",
-    "title": "released v3.4.0",
-    "repo": "jaywcjlove/IconizeFolder",
-    "sha": "5375915c45f6578c7ffb8cb34086bc6ed4f4768b",
-    "url": "https://github.com/jaywcjlove/IconizeFolder/commit/5375915c45f6578c7ffb8cb34086bc6ed4f4768b",
-    "created_at": "2026-07-15T19:28:37.000+08:00",
-    "state": "committer",
-    "version": "3.4.0"
   },
   {
     "id": 4121004782,

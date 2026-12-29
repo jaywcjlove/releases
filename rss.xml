@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Tue, 29 Dec 2026 13:50:29 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 18:54:45 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,46 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[jaywcjlove/hotkeys-js released v4.1.8]]></title>
+            <link>https://github.com/jaywcjlove/hotkeys-js/commit/debe0ba431caa52219fbecf57df8f78b10594fe5</link>
+            <guid>MDY6Q29tbWl0MzU4MzMxNzc6ZGViZTBiYTQzMWNhYTUyMjE5ZmJlY2Y1N2RmOGY3OGIxMDU5NGZlNQ==</guid>
+            <pubDate>Tue, 29 Dec 2026 17:40:23 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/hotkeys-js/commit/debe0ba431caa52219fbecf57df8f78b10594fe5">released v4.1.8</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/svgtofont released v6.7.0]]></title>
+            <link>https://github.com/jaywcjlove/svgtofont/commit/938a2171ae13be3ad6f52f13f7ed83776a4ca1e9</link>
+            <guid>MDY6Q29tbWl0MTQ4ODg4MTU5OjkzOGEyMTcxYWUxM2JlM2FkNmY1MmYxM2Y3ZWQ4Mzc3NmE0Y2ExZTk=</guid>
+            <pubDate>Tue, 29 Dec 2026 17:38:00 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/svgtofont/commit/938a2171ae13be3ad6f52f13f7ed83776a4ca1e9">released v6.7.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-md-editor released v4.2.11]]></title>
+            <link>https://github.com/uiwjs/react-md-editor/commit/f5777cb108aa11ca85afd942a144edf1448013c4</link>
+            <guid>MDY6Q29tbWl0MjAzMDgyMTQ1OmY1Nzc3Y2IxMDhhYTExY2E4NWFmZDk0MmExNDRlZGYxNDQ4MDEzYzQ=</guid>
+            <pubDate>Tue, 29 Dec 2026 16:45:10 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-md-editor/commit/f5777cb108aa11ca85afd942a144edf1448013c4">released v4.2.11</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/uiw released v4.22.7]]></title>
+            <link>https://github.com/uiwjs/uiw/commit/145b7c3307562a866e0ef2369c51e3c3b56e8df3</link>
+            <guid>MDY6Q29tbWl0MTA4NDAzNDEzOjE0NWI3YzMzMDc1NjJhODY2ZTBlZjIzNjljNTFlM2MzYjU2ZThkZjM=</guid>
+            <pubDate>Tue, 29 Dec 2026 16:34:20 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/uiw/commit/145b7c3307562a866e0ef2369c51e3c3b56e8df3">released v4.22.7</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/storbit released v1.0.0]]></title>
+            <link>https://github.com/jaywcjlove/storbit/commit/2d2d9677f44a500a6bb47150bcd63faf79701f11</link>
+            <guid>MDY6Q29tbWl0MTUwNTMwMTc5OToyZDJkOTY3N2Y0NGE1MDBhNmJiNDcxNTBiY2Q2M2ZhZjc5NzAxZjEx</guid>
+            <pubDate>Tue, 29 Dec 2026 15:27:39 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/storbit/commit/2d2d9677f44a500a6bb47150bcd63faf79701f11">released v1.0.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[uiwjs/react-heat-map released v2.3.6]]></title>
             <link>https://github.com/uiwjs/react-heat-map/commit/2d6c7ee46a524fdc5fea884adbe82c675b3db477</link>
@@ -2064,27 +2104,11 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[jaywcjlove/homebrew-tap released v1.7.0(appi18n)]]></title>
-            <link>https://github.com/jaywcjlove/homebrew-tap/commit/1765b853126c2ec7940c690f2378c42745716c17</link>
-            <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDoxNzY1Yjg1MzEyNmMyZWM3OTQwYzY5MGYyMzc4YzQyNzQ1NzE2YzE3</guid>
-            <pubDate>Tue, 21 Jul 2026 10:33:26 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/homebrew-tap/commit/1765b853126c2ec7940c690f2378c42745716c17">released v1.7.0(appi18n)</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
             <title><![CDATA[jaywcjlove/app-i18n released v1.7.0]]></title>
             <link>https://github.com/jaywcjlove/app-i18n/commit/7e0e8acb6bc169113008d788c64a505ad10d4592</link>
             <guid>MDY6Q29tbWl0MTE2NTQ3MTQyNTo3ZTBlOGFjYjZiYzE2OTExMzAwOGQ3ODhjNjRhNTA1YWQxMGQ0NTky</guid>
             <pubDate>Tue, 21 Jul 2026 09:53:47 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/app-i18n/commit/7e0e8acb6bc169113008d788c64a505ad10d4592">released v1.7.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/dock-lift released v1.3.0 #1]]></title>
-            <link>https://github.com/jaywcjlove/dock-lift/commit/93e7ba33fd1b704fc95db6bca6ab6c273bcc995a</link>
-            <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjo5M2U3YmEzM2ZkMWI3MDRmYzk1ZGI2YmNhNmFiNmMyNzNiY2M5OTVh</guid>
-            <pubDate>Tue, 21 Jul 2026 05:48:23 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/dock-lift/commit/93e7ba33fd1b704fc95db6bca6ab6c273bcc995a">released v1.3.0 #1</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
@@ -2111,14 +2135,6 @@ Xcode 26.x swift-frontend crashes in SILPerformanceInliner when
 SWIFT_DEFAULT_ACTOR_ISOLATION is MainActor under -O. Use nonisolated
 defaults so Xcode Cloud Release archives succeed; UI types keep
 explicit @MainActor annotations.</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/IconizeFolder released v3.4.0]]></title>
-            <link>https://github.com/jaywcjlove/IconizeFolder/commit/5375915c45f6578c7ffb8cb34086bc6ed4f4768b</link>
-            <guid>MDY6Q29tbWl0NzY2MjI5OTc1OjUzNzU5MTVjNDVmNjU3OGM3ZmZiOGNiMzQwODZiYzZlZDRmNDc2OGI=</guid>
-            <pubDate>Wed, 15 Jul 2026 11:28:37 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/IconizeFolder/commit/5375915c45f6578c7ffb8cb34086bc6ed4f4768b">released v3.4.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
