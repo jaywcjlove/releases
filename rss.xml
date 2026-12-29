@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Tue, 29 Dec 2026 01:11:46 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 13:50:29 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,98 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/react-heat-map released v2.3.6]]></title>
+            <link>https://github.com/uiwjs/react-heat-map/commit/2d6c7ee46a524fdc5fea884adbe82c675b3db477</link>
+            <guid>MDY6Q29tbWl0MzcyMDYxMjgwOjJkNmM3ZWU0NmE1MjRmZGM1ZmVhODg0YWRiZTgyYzY3NWIzZGI0Nzc=</guid>
+            <pubDate>Tue, 29 Dec 2026 10:39:43 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-heat-map/commit/2d6c7ee46a524fdc5fea884adbe82c675b3db477">released v2.3.6</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-json-view released v2.0.0-alpha.48]]></title>
+            <link>https://github.com/uiwjs/react-json-view/commit/d55fd5231390723810f1dc9c1af2302be3299e93</link>
+            <guid>MDY6Q29tbWl0NjU1MjIxNjY1OmQ1NWZkNTIzMTM5MDcyMzgxMGYxZGM5YzFhZjIzMDJiZTMyOTllOTM=</guid>
+            <pubDate>Tue, 29 Dec 2026 10:33:36 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-json-view/commit/d55fd5231390723810f1dc9c1af2302be3299e93">released v2.0.0-alpha.48</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/hotkeys-js released v4.1.7]]></title>
+            <link>https://github.com/jaywcjlove/hotkeys-js/commit/6fd8bc3cdd5c89045f6a119b587f3441376fcf90</link>
+            <guid>MDY6Q29tbWl0MzU4MzMxNzc6NmZkOGJjM2NkZDVjODkwNDVmNmExMTliNTg3ZjM0NDEzNzZmY2Y5MA==</guid>
+            <pubDate>Tue, 29 Dec 2026 07:12:09 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/hotkeys-js/commit/6fd8bc3cdd5c89045f6a119b587f3441376fcf90">released v4.1.7</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-md-editor released v4.2.10]]></title>
+            <link>https://github.com/uiwjs/react-md-editor/commit/0c6a6a71d9114cd09db9bb90c47c39b12e5f5497</link>
+            <guid>MDY6Q29tbWl0MjAzMDgyMTQ1OjBjNmE2YTcxZDkxMTRjZDA5ZGI5YmI5MGM0N2MzOWIxMmU1ZjU0OTc=</guid>
+            <pubDate>Tue, 29 Dec 2026 06:35:20 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-md-editor/commit/0c6a6a71d9114cd09db9bb90c47c39b12e5f5497">released v4.2.10</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.12.29]]></title>
+            <link>https://github.com/jaywcjlove/github-rank/commit/d8423154f1386862408bc316e20e6d42f4d3ea78</link>
+            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OmQ4NDIzMTU0ZjEzODY4NjI0MDhiYzMxNmUyMGU2ZDQyZjRkM2VhNzg=</guid>
+            <pubDate>Tue, 29 Dec 2026 06:34:43 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/d8423154f1386862408bc316e20e6d42f4d3ea78">chore(release): bump version to 26.12.29</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[DEEIX-AI/winc-registry Update jaywcjlove.open-on-github to 1.3.1]]></title>
+            <link>https://github.com/DEEIX-AI/winc-registry/pull/154</link>
+            <guid>7351800660</guid>
+            <pubDate>Tue, 29 Dec 2026 06:24:59 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/DEEIX-AI/winc-registry/pull/154">Update jaywcjlove.open-on-github to 1.3.1</a>]]></description>
+            <enclosure url="https://github.com/DEEIX-AI.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-codemirror released v4.25.18]]></title>
+            <link>https://github.com/uiwjs/react-codemirror/commit/585dc3b949cd02ba8c9b1e2ff2368df2508acd36</link>
+            <guid>MDY6Q29tbWl0MTM5Mzg3MDI4OjU4NWRjM2I5NDljZDAyYmE4YzliMWUyZmYyMzY4ZGYyNTA4YWNkMzY=</guid>
+            <pubDate>Tue, 29 Dec 2026 06:20:42 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-codemirror/commit/585dc3b949cd02ba8c9b1e2ff2368df2508acd36">released v4.25.18</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/winc-open-on-github chore: Pin native-v1.3.1 release archives in the plugin manifest
+
+Co-authored-by: Grok Build <cursoragent@cursor.com>]]></title>
+            <link>https://github.com/jaywcjlove/winc-open-on-github/commit/14f1d27c5f2f44f2ccdefcbfa311e3dc47b92cf5</link>
+            <guid>MDY6Q29tbWl0MTUxMzEzNzY1NDoxNGYxZDI3YzVmMmY0NGYyY2NkZWZjYmZhMzExZTNkYzQ3YjkyY2Y1</guid>
+            <pubDate>Tue, 29 Dec 2026 05:14:39 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/winc-open-on-github/commit/14f1d27c5f2f44f2ccdefcbfa311e3dc47b92cf5">chore: Pin native-v1.3.1 release archives in the plugin manifest
+
+Co-authored-by: Grok Build <cursoragent@cursor.com></a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-codemirror released v4.25.17]]></title>
+            <link>https://github.com/uiwjs/react-codemirror/commit/01864542fb28a212b06ce518fe23e8a6e23d620c</link>
+            <guid>MDY6Q29tbWl0MTM5Mzg3MDI4OjAxODY0NTQyZmIyOGEyMTJiMDZjZTUxOGZlMjNlOGE2ZTIzZDYyMGM=</guid>
+            <pubDate>Tue, 29 Dec 2026 04:43:14 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-codemirror/commit/01864542fb28a212b06ce518fe23e8a6e23d620c">released v4.25.17</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-json-view released v2.0.0-alpha.47]]></title>
+            <link>https://github.com/uiwjs/react-json-view/commit/f13bc6e16ace1dc668cbc8e280b78d5d9a0a2fcb</link>
+            <guid>MDY6Q29tbWl0NjU1MjIxNjY1OmYxM2JjNmUxNmFjZTFkYzY2OGNiYzhlMjgwYjc4ZDVkOWEwYTJmY2I=</guid>
+            <pubDate>Tue, 29 Dec 2026 04:20:11 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-json-view/commit/f13bc6e16ace1dc668cbc8e280b78d5d9a0a2fcb">released v2.0.0-alpha.47</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-color released v2.10.17]]></title>
+            <link>https://github.com/uiwjs/react-color/commit/c72354b12298d4d412ee645b4f82ca643a755a0f</link>
+            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OmM3MjM1NGIxMjI5OGQ0ZDQxMmVlNjQ1YjRmODJjYTY0M2E3NTVhMGY=</guid>
+            <pubDate>Tue, 29 Dec 2026 03:59:52 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/c72354b12298d4d412ee645b4f82ca643a755a0f">released v2.10.17</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[uiwjs/react-md-editor released v4.2.9]]></title>
             <link>https://github.com/uiwjs/react-md-editor/commit/43fda5faf0efbf655e6f1762cd94f41c28f37753</link>
@@ -1900,14 +1992,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.7.29]]></title>
-            <link>https://github.com/jaywcjlove/github-rank/commit/2d8a79c848a7f73f7f4b47f97908ee711cc715fb</link>
-            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OjJkOGE3OWM4NDhhN2Y3M2Y3ZjRiNDdmOTc5MDhlZTcxMWNjNzE1ZmI=</guid>
-            <pubDate>Wed, 29 Jul 2026 03:04:14 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/2d8a79c848a7f73f7f4b47f97908ee711cc715fb">chore(release): bump version to 26.7.29</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
             <title><![CDATA[jaywcjlove/create-custom-symbols released v3.2.0]]></title>
             <link>https://github.com/jaywcjlove/create-custom-symbols/commit/d87ceb70765a7bf74148209b1b4a08d8b168ce05</link>
             <guid>MDY6Q29tbWl0Nzc5NTk5Mjc1OmQ4N2NlYjcwNzY1YTdiZjc0MTQ4MjA5YjFiNGEwOGQ4YjE2OGNlMDU=</guid>
@@ -1956,14 +2040,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[jaywcjlove/focus-cursor released v3.1.0]]></title>
-            <link>https://github.com/jaywcjlove/focus-cursor/commit/fc822f1030f040eef4e0c887d28b90a55a95f5ae</link>
-            <guid>MDY6Q29tbWl0OTUyMzYzNjEyOmZjODIyZjEwMzBmMDQwZWVmNGUwYzg4N2QyOGI5MGE1NWE5NWY1YWU=</guid>
-            <pubDate>Sat, 25 Jul 2026 15:20:34 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/focus-cursor/commit/fc822f1030f040eef4e0c887d28b90a55a95f5ae">released v3.1.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
             <title><![CDATA[jaywcjlove/audioer released v2.4.0]]></title>
             <link>https://github.com/jaywcjlove/audioer/commit/12c763f98dbf555c7da1500c796e36aad2dec227</link>
             <guid>MDY6Q29tbWl0OTczMzQxMDA3OjEyYzc2M2Y5OGRiZjU1NWM3ZGExNTAwYzc5NmUzNmFhZDJkZWMyMjc=</guid>
@@ -1985,22 +2061,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTA1ODI0NTA3NDo4ZWQ3N2U0M2UyMDMwOTUyM2I4YjUxMzNjZjhiYmFkMTgzMmU0YmQ0</guid>
             <pubDate>Wed, 22 Jul 2026 17:16:31 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/vidcrop/commit/8ed77e43e20309523b8b5133cf8bbad1832e4bd4">released v1.8.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/screen-test released v1.3.0]]></title>
-            <link>https://github.com/jaywcjlove/screen-test/commit/0f4d39c1af6b0cfe9a74807e80426774ee261d49</link>
-            <guid>MDY6Q29tbWl0MTEyNjg5NjA0MDowZjRkMzljMWFmNmIwY2ZlOWE3NDgwN2U4MDQyNjc3NGVlMjYxZDQ5</guid>
-            <pubDate>Wed, 22 Jul 2026 09:34:06 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/screen-test/commit/0f4d39c1af6b0cfe9a74807e80426774ee261d49">released v1.3.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/dock-lift released v1.3.0 build 6]]></title>
-            <link>https://github.com/jaywcjlove/dock-lift/commit/bc01c4ea48ace068f4b0ddb27749f5456dd0e458</link>
-            <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjpiYzAxYzRlYTQ4YWNlMDY4ZjRiMGRkYjI3NzQ5ZjU0NTZkZDBlNDU4</guid>
-            <pubDate>Tue, 21 Jul 2026 15:09:41 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/dock-lift/commit/bc01c4ea48ace068f4b0ddb27749f5456dd0e458">released v1.3.0 build 6</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
@@ -2036,11 +2096,21 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[jaywcjlove/dock-lift released v1.2.0]]></title>
-            <link>https://github.com/jaywcjlove/dock-lift/commit/20710a35a77a33e7f9b8d38e8b2ca5786bbf281e</link>
-            <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjoyMDcxMGEzNWE3N2EzM2U3ZjliOGQzOGU4YjJjYTU3ODZiYmYyODFl</guid>
-            <pubDate>Fri, 17 Jul 2026 15:49:35 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/dock-lift/commit/20710a35a77a33e7f9b8d38e8b2ca5786bbf281e">released v1.2.0</a>]]></description>
+            <title><![CDATA[jaywcjlove/dock-lift fix: disable default MainActor isolation for Xcode 26 Release builds
+
+Xcode 26.x swift-frontend crashes in SILPerformanceInliner when
+SWIFT_DEFAULT_ACTOR_ISOLATION is MainActor under -O. Use nonisolated
+defaults so Xcode Cloud Release archives succeed; UI types keep
+explicit @MainActor annotations.]]></title>
+            <link>https://github.com/jaywcjlove/dock-lift/commit/e4ef8116de6151766cd16e15237081ca501b7ea6</link>
+            <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjplNGVmODExNmRlNjE1MTc2NmNkMTZlMTUyMzcwODFjYTUwMWI3ZWE2</guid>
+            <pubDate>Thu, 16 Jul 2026 19:16:25 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/dock-lift/commit/e4ef8116de6151766cd16e15237081ca501b7ea6">fix: disable default MainActor isolation for Xcode 26 Release builds
+
+Xcode 26.x swift-frontend crashes in SILPerformanceInliner when
+SWIFT_DEFAULT_ACTOR_ISOLATION is MainActor under -O. Use nonisolated
+defaults so Xcode Cloud Release archives succeed; UI types keep
+explicit @MainActor annotations.</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
@@ -2337,14 +2407,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>912059291</guid>
             <pubDate>Sat, 05 Jun 2021 01:58:22 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/brillout/awesome-react-components/pull/302">Add react-monacoeditor</a>]]></description>
-            <enclosure url="https://github.com/brillout.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[brillout/awesome-react-components Add react-heat-map]]></title>
-            <link>https://github.com/brillout/awesome-react-components/pull/301</link>
-            <guid>911688987</guid>
-            <pubDate>Fri, 04 Jun 2021 16:58:21 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/brillout/awesome-react-components/pull/301">Add react-heat-map</a>]]></description>
             <enclosure url="https://github.com/brillout.png" length="0" type="image/png"/>
         </item>
     </channel>
