@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Wed, 30 Dec 2026 22:52:35 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 13:22:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,22 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/react-color released v2.10.20]]></title>
+            <link>https://github.com/uiwjs/react-color/commit/d46e0b765cac687886f947a8ecbc0ff5f5ceec14</link>
+            <guid>MDY6Q29tbWl0MzgyMzI3NjY4OmQ0NmUwYjc2NWNhYzY4Nzg4NmY5NDdhOGVjYmMwZmY1ZjVjZWVjMTQ=</guid>
+            <pubDate>Thu, 31 Dec 2026 13:19:49 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-color/commit/d46e0b765cac687886f947a8ecbc0ff5f5ceec14">released v2.10.20</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[DEEIX-AI/winc-registry Update jaywcjlove.open-on-github to 1.4.0]]></title>
+            <link>https://github.com/DEEIX-AI/winc-registry/pull/203</link>
+            <guid>7400577521</guid>
+            <pubDate>Thu, 31 Dec 2026 02:08:05 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/DEEIX-AI/winc-registry/pull/203">Update jaywcjlove.open-on-github to 1.4.0</a>]]></description>
+            <enclosure url="https://github.com/DEEIX-AI.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/awesome-mac Add anclav to Virtualization (#6291)
 
@@ -2004,14 +2020,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[jaywcjlove/github-rank chore(release): bump version to 26.8.8]]></title>
-            <link>https://github.com/jaywcjlove/github-rank/commit/fc4e9312271bee9c66922919321d7acd7b8e62a5</link>
-            <guid>MDY6Q29tbWl0MTgxMjAwMzY0OmZjNGU5MzEyMjcxYmVlOWM2NjkyMjkxOTMyMWQ3YWNkN2I4ZTYyYTU=</guid>
-            <pubDate>Sat, 08 Aug 2026 02:07:13 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/github-rank/commit/fc4e9312271bee9c66922919321d7acd7b8e62a5">chore(release): bump version to 26.8.8</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
             <title><![CDATA[jaywcjlove/zipora released v1.9.0]]></title>
             <link>https://github.com/jaywcjlove/zipora/commit/56b7aa4befb4916abb62f98e4918413e336f6516</link>
             <guid>MDY6Q29tbWl0MTIzMDg1MTYyNzo1NmI3YWE0YmVmYjQ5MTZhYmI2MmY5OGU0OTE4NDEzZTMzNmY2NTE2</guid>
@@ -2129,24 +2137,6 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <guid>MDY6Q29tbWl0MTE1MzgxNjkyNzpjM2MxMmFiMmY5NTAxZDIzNjdhOTM4YTNhZWY1MDIxOTNiMWFkYjlj</guid>
             <pubDate>Thu, 30 Jul 2026 18:29:52 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/scap/commit/c3c12ab2f9501d2367a938a3aef502193b1adb9c">released v1.6.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/dock-lift fix: disable default MainActor isolation for Xcode 26 Release builds
-
-Xcode 26.x swift-frontend crashes in SILPerformanceInliner when
-SWIFT_DEFAULT_ACTOR_ISOLATION is MainActor under -O. Use nonisolated
-defaults so Xcode Cloud Release archives succeed; UI types keep
-explicit @MainActor annotations.]]></title>
-            <link>https://github.com/jaywcjlove/dock-lift/commit/e4ef8116de6151766cd16e15237081ca501b7ea6</link>
-            <guid>MDY6Q29tbWl0MTMwMjk3NTMwMjplNGVmODExNmRlNjE1MTc2NmNkMTZlMTUyMzcwODFjYTUwMWI3ZWE2</guid>
-            <pubDate>Thu, 16 Jul 2026 19:16:25 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/dock-lift/commit/e4ef8116de6151766cd16e15237081ca501b7ea6">fix: disable default MainActor isolation for Xcode 26 Release builds
-
-Xcode 26.x swift-frontend crashes in SILPerformanceInliner when
-SWIFT_DEFAULT_ACTOR_ISOLATION is MainActor under -O. Use nonisolated
-defaults so Xcode Cloud Release archives succeed; UI types keep
-explicit @MainActor annotations.</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
@@ -2427,14 +2417,6 @@ explicit @MainActor annotations.</a>]]></description>
             <guid>912094518</guid>
             <pubDate>Sat, 05 Jun 2021 04:09:11 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/brillout/awesome-react-components/pull/303">Add react-codemirror</a>]]></description>
-            <enclosure url="https://github.com/brillout.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[brillout/awesome-react-components Add react-monacoeditor]]></title>
-            <link>https://github.com/brillout/awesome-react-components/pull/302</link>
-            <guid>912059291</guid>
-            <pubDate>Sat, 05 Jun 2021 01:58:22 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/brillout/awesome-react-components/pull/302">Add react-monacoeditor</a>]]></description>
             <enclosure url="https://github.com/brillout.png" length="0" type="image/png"/>
         </item>
     </channel>

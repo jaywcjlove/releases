@@ -1,5 +1,27 @@
 [
   {
+    "id": "MDY6Q29tbWl0MzgyMzI3NjY4OmQ0NmUwYjc2NWNhYzY4Nzg4NmY5NDdhOGVjYmMwZmY1ZjVjZWVjMTQ=",
+    "type": "commits",
+    "title": "released v2.10.20",
+    "repo": "uiwjs/react-color",
+    "sha": "d46e0b765cac687886f947a8ecbc0ff5f5ceec14",
+    "url": "https://github.com/uiwjs/react-color/commit/d46e0b765cac687886f947a8ecbc0ff5f5ceec14",
+    "created_at": "2026-12-31T21:19:49.000+08:00",
+    "state": "committer",
+    "version": "2.10.20"
+  },
+  {
+    "id": 7400577521,
+    "type": "Organization",
+    "repo": "DEEIX-AI/winc-registry",
+    "title": "Update jaywcjlove.open-on-github to 1.4.0",
+    "url": "https://github.com/DEEIX-AI/winc-registry/pull/203",
+    "created_at": "2026-12-31T02:08:05Z",
+    "state": "merged",
+    "number": 203,
+    "stars": "6"
+  },
+  {
     "id": "MDY6Q29tbWl0NjM1MzkwNTU6YWFlODgxOTdlNTg4YTk0NmNkZjA3NWM3Y2UxYWQ5MTYzOWQxMzQwZA==",
     "type": "commits",
     "title": "Add anclav to Virtualization (#6291)\n\nCo-authored-by: anclav-dev <release@anclav.sh>",
@@ -2662,17 +2684,6 @@
     "version": "3.1.0"
   },
   {
-    "id": "MDY6Q29tbWl0MTgxMjAwMzY0OmZjNGU5MzEyMjcxYmVlOWM2NjkyMjkxOTMyMWQ3YWNkN2I4ZTYyYTU=",
-    "type": "commits",
-    "title": "chore(release): bump version to 26.8.8",
-    "repo": "jaywcjlove/github-rank",
-    "sha": "fc4e9312271bee9c66922919321d7acd7b8e62a5",
-    "url": "https://github.com/jaywcjlove/github-rank/commit/fc4e9312271bee9c66922919321d7acd7b8e62a5",
-    "created_at": "2026-08-08T02:07:13.000Z",
-    "state": "committer",
-    "version": "26.8.8"
-  },
-  {
     "id": "MDY6Q29tbWl0MTIzMDg1MTYyNzo1NmI3YWE0YmVmYjQ5MTZhYmI2MmY5OGU0OTE4NDEzZTMzNmY2NTE2",
     "type": "commits",
     "title": "released v1.9.0",
@@ -2836,17 +2847,6 @@
     "created_at": "2026-07-31T02:29:52.000+08:00",
     "state": "committer",
     "version": "1.6.0"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTMwMjk3NTMwMjplNGVmODExNmRlNjE1MTc2NmNkMTZlMTUyMzcwODFjYTUwMWI3ZWE2",
-    "type": "commits",
-    "title": "fix: disable default MainActor isolation for Xcode 26 Release builds\n\nXcode 26.x swift-frontend crashes in SILPerformanceInliner when\nSWIFT_DEFAULT_ACTOR_ISOLATION is MainActor under -O. Use nonisolated\ndefaults so Xcode Cloud Release archives succeed; UI types keep\nexplicit @MainActor annotations.",
-    "repo": "jaywcjlove/dock-lift",
-    "sha": "e4ef8116de6151766cd16e15237081ca501b7ea6",
-    "url": "https://github.com/jaywcjlove/dock-lift/commit/e4ef8116de6151766cd16e15237081ca501b7ea6",
-    "created_at": "2026-07-17T03:16:25.000+08:00",
-    "state": "committer",
-    "version": ""
   },
   {
     "id": 4121004782,
@@ -3231,17 +3231,6 @@
     "created_at": "2021-06-05T04:09:11Z",
     "state": "merged",
     "number": 303,
-    "stars": "49.2K"
-  },
-  {
-    "id": 912059291,
-    "type": "User",
-    "repo": "brillout/awesome-react-components",
-    "title": "Add react-monacoeditor",
-    "url": "https://github.com/brillout/awesome-react-components/pull/302",
-    "created_at": "2021-06-05T01:58:22Z",
-    "state": "merged",
-    "number": 302,
     "stars": "49.2K"
   }
 ]
