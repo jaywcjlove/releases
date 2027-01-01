@@ -49,7 +49,7 @@
   <br />
 </div>
 
-Update date: <!--GAMFC-->2026-12-31 22:46:13<!--GAMFC-END-->
+Update date: <!--GAMFC-->2027-01-01 13:52:51<!--GAMFC-END-->
 
 ```sh
 https://wangchujiang.com/releases/
