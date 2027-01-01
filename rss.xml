@@ -4,7 +4,7 @@
         <title>Kenny Wang is Releasing &amp; Contributing...</title>
         <link>https://wangchujiang.com/releases</link>
         <description>Kenny Wang's recent releases &amp; contributing</description>
-        <lastBuildDate>Fri, 01 Jan 2027 13:52:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 22:51:04 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>en</language>
@@ -15,6 +15,46 @@
         </image>
         <copyright>CC BY-NC-SA 4.0 2024 © Kenny Wang</copyright>
         <atom:link href="https://wangchujiang.com/releases/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[uiwjs/react-json-view released v2.0.0-alpha.51]]></title>
+            <link>https://github.com/uiwjs/react-json-view/commit/2a162d541b068ab0970855c66f620fac636541f1</link>
+            <guid>MDY6Q29tbWl0NjU1MjIxNjY1OjJhMTYyZDU0MWIwNjhhYjA5NzA4NTVjNjZmNjIwZmFjNjM2NTQxZjE=</guid>
+            <pubDate>Fri, 01 Jan 2027 16:55:41 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-json-view/commit/2a162d541b068ab0970855c66f620fac636541f1">released v2.0.0-alpha.51</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/free-font released v2.31.0]]></title>
+            <link>https://github.com/jaywcjlove/free-font/commit/d8b8d79f0745497b249a3de2fdc150b9ea54edd9</link>
+            <guid>MDY6Q29tbWl0ODI5NDU3NTI2OmQ4YjhkNzlmMDc0NTQ5N2IyNDlhM2RlMmZkYzE1MGI5ZWE1NGVkZDk=</guid>
+            <pubDate>Fri, 01 Jan 2027 16:01:08 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/free-font/commit/d8b8d79f0745497b249a3de2fdc150b9ea54edd9">released v2.31.0</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/hotkeys-js released v4.2.1]]></title>
+            <link>https://github.com/jaywcjlove/hotkeys-js/commit/930392f99d7f2430c6398df8bb352f3e7c7b5cf0</link>
+            <guid>MDY6Q29tbWl0MzU4MzMxNzc6OTMwMzkyZjk5ZDdmMjQzMGM2Mzk4ZGY4YmIzNTJmM2U3YzdiNWNmMA==</guid>
+            <pubDate>Fri, 01 Jan 2027 15:24:07 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/hotkeys-js/commit/930392f99d7f2430c6398df8bb352f3e7c7b5cf0">released v4.2.1</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[uiwjs/react-watermark released v1.0.2]]></title>
+            <link>https://github.com/uiwjs/react-watermark/commit/438b526c855ef5f76864edb4a56c9fb0a70d0c29</link>
+            <guid>MDY6Q29tbWl0NTM2NDM1MTg4OjQzOGI1MjZjODU1ZWY1Zjc2ODY0ZWRiNGE1NmM5ZmIwYTcwZDBjMjk=</guid>
+            <pubDate>Fri, 01 Jan 2027 14:45:30 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/uiwjs/react-watermark/commit/438b526c855ef5f76864edb4a56c9fb0a70d0c29">released v1.0.2</a>]]></description>
+            <enclosure url="https://github.com/uiwjs.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[jaywcjlove/rehype-attr released v4.1.5]]></title>
+            <link>https://github.com/jaywcjlove/rehype-attr/commit/08e43d5cc37db329c8f51a8915b2f0a35512192a</link>
+            <guid>MDY6Q29tbWl0MzY3MzMxMzE0OjA4ZTQzZDVjYzM3ZGIzMjljOGY1MWE4OTE1YjJmMGEzNTUxMjE5MmE=</guid>
+            <pubDate>Fri, 01 Jan 2027 14:37:01 GMT</pubDate>
+            <description><![CDATA[<a href="https://github.com/jaywcjlove/rehype-attr/commit/08e43d5cc37db329c8f51a8915b2f0a35512192a">released v4.1.5</a>]]></description>
+            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[jaywcjlove/local-ip-url released v1.0.12]]></title>
             <link>https://github.com/jaywcjlove/local-ip-url/commit/4f7323d5578860208ac2e2330f2f338c78c8762c</link>
@@ -2124,27 +2164,11 @@ Co-authored-by: 小弟调调 <kennyiseeyou@gmail.com></a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
-            <title><![CDATA[jaywcjlove/deskmark released v1.8.0]]></title>
-            <link>https://github.com/jaywcjlove/deskmark/commit/5a9a182e9c8d17240bd1af06a0f87fa15744ed14</link>
-            <guid>MDY6Q29tbWl0MTEwNzgxNDE2NTo1YTlhMTgyZTljOGQxNzI0MGJkMWFmMDZhMGY4N2ZhMTU3NDRlZDE0</guid>
-            <pubDate>Sun, 02 Aug 2026 06:29:00 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/deskmark/commit/5a9a182e9c8d17240bd1af06a0f87fa15744ed14">released v1.8.0</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
             <title><![CDATA[jaywcjlove/homebrew-tap released v0.1.8 (spa)]]></title>
             <link>https://github.com/jaywcjlove/homebrew-tap/commit/e300e1c6d35904d646fb08ea4ab85760481f2c4b</link>
             <guid>MDY6Q29tbWl0MTE2NzYwMzkxNDplMzAwZTFjNmQzNTkwNGQ2NDZmYjA4ZWE0YWI4NTc2MDQ4MWYyYzRi</guid>
             <pubDate>Sat, 01 Aug 2026 16:16:15 GMT</pubDate>
             <description><![CDATA[<a href="https://github.com/jaywcjlove/homebrew-tap/commit/e300e1c6d35904d646fb08ea4ab85760481f2c4b">released v0.1.8 (spa)</a>]]></description>
-            <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[jaywcjlove/scap released v1.7.0]]></title>
-            <link>https://github.com/jaywcjlove/scap/commit/a70078a25ef3038989244a09af36525f8f0df17e</link>
-            <guid>MDY6Q29tbWl0MTE1MzgxNjkyNzphNzAwNzhhMjVlZjMwMzg5ODkyNDRhMDlhZjM2NTI1ZjhmMGRmMTdl</guid>
-            <pubDate>Sat, 01 Aug 2026 07:04:50 GMT</pubDate>
-            <description><![CDATA[<a href="https://github.com/jaywcjlove/scap/commit/a70078a25ef3038989244a09af36525f8f0df17e">released v1.7.0</a>]]></description>
             <enclosure url="https://github.com/jaywcjlove.png" length="0" type="image/png"/>
         </item>
         <item>
