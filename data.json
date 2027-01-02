@@ -1,5 +1,38 @@
 [
   {
+    "id": "MDY6Q29tbWl0MzU4MzMxNzc6ZGQwZmEyOTFkNGQ4YjhlZThhMzNhYTdhY2Y3NzNjODNlN2QzNzViNA==",
+    "type": "commits",
+    "title": "released v4.2.3",
+    "repo": "jaywcjlove/hotkeys-js",
+    "sha": "dd0fa291d4d8b8ee8a33aa7acf773c83e7d375b4",
+    "url": "https://github.com/jaywcjlove/hotkeys-js/commit/dd0fa291d4d8b8ee8a33aa7acf773c83e7d375b4",
+    "created_at": "2027-01-02T18:16:40.000+08:00",
+    "state": "committer",
+    "version": "4.2.3"
+  },
+  {
+    "id": "MDY6Q29tbWl0MTM5Mzg3MDI4OjJjOWE0NjZmNmU4OTdhMmQ0NzkwOTNmNDExNGQ0OWVlMTY4NTE0NDM=",
+    "type": "commits",
+    "title": "released v4.25.21",
+    "repo": "uiwjs/react-codemirror",
+    "sha": "2c9a466f6e897a2d479093f4114d49ee16851443",
+    "url": "https://github.com/uiwjs/react-codemirror/commit/2c9a466f6e897a2d479093f4114d49ee16851443",
+    "created_at": "2027-01-02T14:39:59.000+08:00",
+    "state": "committer",
+    "version": "4.25.21"
+  },
+  {
+    "id": "MDY6Q29tbWl0MjAzMDgyMTQ1OjRlNWUwOTFkZWZlMGQwMjY3NmVhZTY5NmQxNWE5ZTMxZmJmNThjNjM=",
+    "type": "commits",
+    "title": "released v4.2.13",
+    "repo": "uiwjs/react-md-editor",
+    "sha": "4e5e091defe0d02676eae696d15a9e31fbf58c63",
+    "url": "https://github.com/uiwjs/react-md-editor/commit/4e5e091defe0d02676eae696d15a9e31fbf58c63",
+    "created_at": "2027-01-02T14:20:50.000+08:00",
+    "state": "committer",
+    "version": "4.2.13"
+  },
+  {
     "id": "MDY6Q29tbWl0NjU1MjIxNjY1OjJhMTYyZDU0MWIwNjhhYjA5NzA4NTVjNjZmNjIwZmFjNjM2NTQxZjE=",
     "type": "commits",
     "title": "released v2.0.0-alpha.51",
@@ -162,7 +195,7 @@
     "created_at": "2026-12-31T02:08:05Z",
     "state": "merged",
     "number": 203,
-    "stars": "7"
+    "stars": "8"
   },
   {
     "id": "MDY6Q29tbWl0NjM1MzkwNTU6YWFlODgxOTdlNTg4YTk0NmNkZjA3NWM3Y2UxYWQ5MTYzOWQxMzQwZA==",
@@ -470,7 +503,7 @@
     "created_at": "2026-12-29T06:24:59Z",
     "state": "merged",
     "number": 154,
-    "stars": "7"
+    "stars": "8"
   },
   {
     "id": "MDY6Q29tbWl0MTM5Mzg3MDI4OjU4NWRjM2I5NDljZDAyYmE4YzliMWUyZmYyMzY4ZGYyNTA4YWNkMzY=",
@@ -613,7 +646,7 @@
     "created_at": "2026-12-27T00:16:52Z",
     "state": "merged",
     "number": 83,
-    "stars": "7"
+    "stars": "8"
   },
   {
     "id": "MDY6Q29tbWl0OTk1NDI4MjY0OjE4YjAwYjI5MjFjN2E2YjljMjIwZmFkMjZhZjJhNTU0ZWVjN2EzOTA=",
@@ -2860,50 +2893,6 @@
     "version": "1.13.0"
   },
   {
-    "id": "MDY6Q29tbWl0ODc3MTUwMDI1OmU5OWE3YzljM2JhYmI5NmZjNDg4NTMxODBlNjY5ZjZjYTM5ZTg4ZmE=",
-    "type": "commits",
-    "title": "released v4.10.0",
-    "repo": "jaywcjlove/rightmenu-master",
-    "sha": "e99a7c9c3babb96fc48853180e669f6ca39e88fa",
-    "url": "https://github.com/jaywcjlove/rightmenu-master/commit/e99a7c9c3babb96fc48853180e669f6ca39e88fa",
-    "created_at": "2026-08-04T11:54:06.000+08:00",
-    "state": "committer",
-    "version": "4.10.0"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDo4Y2M5MmM0ODQ1MWVlZjU3YTQ4ZTYyOWVjNTAwMjYwYzJmZTJmNDM1",
-    "type": "commits",
-    "title": "released v1.12.0",
-    "repo": "jaywcjlove/vidcrop",
-    "sha": "8cc92c48451eef57a48e629ec500260c2fe2f435",
-    "url": "https://github.com/jaywcjlove/vidcrop/commit/8cc92c48451eef57a48e629ec500260c2fe2f435",
-    "created_at": "2026-08-04T01:56:54.000+08:00",
-    "state": "committer",
-    "version": "1.12.0"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTE2NzYwMzkxNDplMzAwZTFjNmQzNTkwNGQ2NDZmYjA4ZWE0YWI4NTc2MDQ4MWYyYzRi",
-    "type": "commits",
-    "title": "released v0.1.8 (spa)",
-    "repo": "jaywcjlove/homebrew-tap",
-    "sha": "e300e1c6d35904d646fb08ea4ab85760481f2c4b",
-    "url": "https://github.com/jaywcjlove/homebrew-tap/commit/e300e1c6d35904d646fb08ea4ab85760481f2c4b",
-    "created_at": "2026-08-02T00:16:15.000+08:00",
-    "state": "committer",
-    "version": "0.1.8"
-  },
-  {
-    "id": "MDY6Q29tbWl0MTA1ODI0NTA3NDpmMDY0OGY0MzJiMDdhMzJhMzU0OTNmY2ZhMWE2MjA1MzliYWNkOWJj",
-    "type": "commits",
-    "title": "released v1.10.0",
-    "repo": "jaywcjlove/vidcrop",
-    "sha": "f0648f432b07a32a35493fcfa1a620539bacd9bc",
-    "url": "https://github.com/jaywcjlove/vidcrop/commit/f0648f432b07a32a35493fcfa1a620539bacd9bc",
-    "created_at": "2026-07-31T15:56:17.000+08:00",
-    "state": "committer",
-    "version": "1.10.0"
-  },
-  {
     "id": 4121004782,
     "type": "Organization",
     "repo": "rorkai/App-Store-Connect-CLI",
@@ -3077,7 +3066,7 @@
     "created_at": "2025-06-24T13:25:02Z",
     "state": "merged",
     "number": 6,
-    "stars": "551"
+    "stars": "552"
   },
   {
     "id": 2526870275,
